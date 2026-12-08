@@ -4,7 +4,7 @@ Tags: cookie consent, gdpr, ccpa, cookie banner, privacy
 Requires at least: 6.2
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.4
+Stable tag: 1.0.5
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -14,6 +14,8 @@ Cookie consent banner, script blocking, Google Consent Mode v2, cookie scanner, 
 == Description ==
 
 CookieRay is a cookie consent and privacy tooling plugin for WordPress. It stores data on your hosting account and runs in your environment. There is no external SaaS dashboard for site operation.
+
+https://www.youtube.com/watch?v=aBWRun5xasY
 
 CookieRay helps website owners manage cookie consent settings for GDPR, CCPA, ePrivacy, and other privacy-related requirements. Legal compliance depends on your website setup, third-party tools, region, and how the plugin is configured.
 
@@ -216,6 +218,17 @@ Google Consent Mode documentation: https://support.google.com/analytics/answer/9
 
 == Changelog ==
 
+= 1.0.5 =
+
+* Improved: Loading placeholders on Dashboard, Cookie Inventory, Banner Design, Consent Logs, Scan History, and Settings now match each page's layout.
+* Improved: Cookie Inventory and Consent Logs keep the current rows visible while a new page or filter loads, and search waits until you stop typing.
+* Improved: Clearer empty messages when a search or filter matches no cookies or consent logs.
+* Improved: Banner Design and Settings show an error with a "Try again" button if they fail to load.
+* Fixed: Admin pages showing no data on sites that use the "Plain" permalink setting.
+* Fixed: Admin pages showing empty data without an error when the server returned an unexpected response.
+* Fixed: Stats cards briefly showing 0 values and "nothing to review" before data finished loading.
+* Fixed: Consent Logs and Scan History flashing back to "Loading…" on every page or filter change.
+
 = 1.0.4 =
 
 * Fixed: Dashboard compliance checklist counting a placeholder "#" privacy policy link as configured.
@@ -256,6 +269,9 @@ Google Consent Mode documentation: https://support.google.com/analytics/answer/9
 * Responsive admin chrome with mobile-aware navigation behavior.
 
 == Upgrade Notice ==
+
+= 1.0.5 =
+Smoother admin loading, faster search, and a fix for admin pages showing no data on sites using Plain permalinks.
 
 = 1.0.4 =
 More accurate compliance score and labels on the Dashboard and Settings pages, readable license dates, and tested with WordPress 7.1 and PHP 8.4.

@@ -14,6 +14,17 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 return array(
+	'1.0.5' => array(
+		'date'  => '2026-12-08',
+		'items' => array(
+			'Improved loading placeholders on every admin page so they match the page layout.',
+			'Cookie Inventory and Consent Logs keep rows visible while loading, and search waits until you stop typing.',
+			'Clearer messages when a search or filter matches nothing.',
+			'Banner Design and Settings now show an error with a Try again button if they fail to load.',
+			'Fixed admin pages showing no data on sites using the Plain permalink setting.',
+			'Fixed stats briefly showing 0 values before data finished loading.',
+		),
+	),
 	'1.0.4' => array(
 		'date'  => '2026-10-14',
 		'items' => array(

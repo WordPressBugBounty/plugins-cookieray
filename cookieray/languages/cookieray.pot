@@ -2,14 +2,14 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: CookieRay 1.0.2\n"
+"Project-Id-Version: CookieRay 1.0.5\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/cookieray\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-08-20T12:06:58+00:00\n"
+"POT-Creation-Date: 2026-12-08T06:15:58+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: cookieray\n"
@@ -20,7 +20,7 @@ msgstr ""
 #: includes/class-admin.php:91
 #: build/admin.js:438
 #: src/admin/components/layout/Sidebar.jsx:111
-#: build/admin.js:42747
+#: build/admin.js:42884
 msgid "CookieRay"
 msgstr ""
 
@@ -68,34 +68,34 @@ msgstr ""
 #: includes/class-admin.php:41
 #: build/admin.js:438
 #: src/admin/components/layout/Sidebar.jsx:18
-#: src/admin/pages/CookieInventory.jsx:156
-#: build/admin.js:42654
-#: build/admin.js:46717
+#: src/admin/pages/CookieInventory.jsx:160
+#: build/admin.js:42791
+#: build/admin.js:47134
 msgid "Cookie Inventory"
 msgstr ""
 
 #: includes/class-admin.php:45
 #: build/admin.js:438
 #: src/admin/components/layout/Sidebar.jsx:19
-#: src/admin/pages/BannerDesign.jsx:96
-#: build/admin.js:42655
-#: build/admin.js:47739
+#: src/admin/pages/BannerDesign.jsx:198
+#: build/admin.js:42792
+#: build/admin.js:48348
 msgid "Banner Design"
 msgstr ""
 
 #: includes/class-admin.php:49
 #: build/admin.js:438
 #: src/admin/components/layout/Sidebar.jsx:20
-#: src/admin/pages/ConsentLogs.jsx:328
-#: build/admin.js:42656
-#: build/admin.js:48141
+#: src/admin/pages/ConsentLogs.jsx:335
+#: build/admin.js:42793
+#: build/admin.js:48758
 msgid "Consent Logs"
 msgstr ""
 
 #: includes/class-admin.php:53
 #: build/admin.js:438
 #: src/admin/components/layout/Sidebar.jsx:21
-#: build/admin.js:42657
+#: build/admin.js:42794
 msgid "Scan History"
 msgstr ""
 
@@ -103,21 +103,21 @@ msgstr ""
 #: includes/class-frontend.php:220
 #: build/admin.js:438
 #: src/admin/components/layout/Sidebar.jsx:25
-#: build/admin.js:42661
+#: build/admin.js:42798
 msgid "Settings"
 msgstr ""
 
 #: includes/class-admin.php:66
 #: build/admin.js:438
 #: src/admin/components/layout/Sidebar.jsx:30
-#: build/admin.js:42666
+#: build/admin.js:42803
 msgid "License"
 msgstr ""
 
 #: includes/class-admin.php:66
 #: build/admin.js:438
 #: src/admin/components/layout/Sidebar.jsx:30
-#: build/admin.js:42666
+#: build/admin.js:42803
 msgid "Upgrade to Pro"
 msgstr ""
 
@@ -126,17 +126,17 @@ msgstr ""
 #: build/admin.js:445
 #: src/admin/components/layout/Sidebar.jsx:34
 #: src/admin/pages/Support.jsx:10
-#: build/admin.js:42670
-#: build/admin.js:51351
+#: build/admin.js:42807
+#: build/admin.js:52220
 msgid "Support"
 msgstr ""
 
 #: includes/class-admin.php:107
 #: build/admin.js:438
 #: src/admin/components/layout/Sidebar.jsx:17
-#: src/admin/pages/Dashboard.jsx:49
-#: build/admin.js:42653
-#: build/admin.js:44192
+#: src/admin/pages/Dashboard.jsx:41
+#: build/admin.js:42790
+#: build/admin.js:44525
 msgid "Dashboard"
 msgstr ""
 
@@ -163,8 +163,8 @@ msgstr ""
 #: includes/class-frontend.php:255
 #: includes/rest/class-rest-banner.php:141
 #: build/admin.js:438
-#: src/admin/components/banner/BannerEditor.jsx:69
-#: build/admin.js:47044
+#: src/admin/components/banner/BannerEditor.jsx:71
+#: build/admin.js:47550
 msgid "Strictly Necessary"
 msgstr ""
 
@@ -176,10 +176,10 @@ msgstr ""
 #: includes/class-frontend.php:259
 #: includes/rest/class-rest-banner.php:145
 #: build/admin.js:438
-#: src/admin/components/banner/BannerEditor.jsx:70
+#: src/admin/components/banner/BannerEditor.jsx:72
 #: src/admin/components/dashboard/ActiveCookiesCard.jsx:34
-#: build/admin.js:43514
-#: build/admin.js:47045
+#: build/admin.js:43651
+#: build/admin.js:47551
 msgid "Analytics"
 msgstr ""
 
@@ -191,12 +191,12 @@ msgstr ""
 #: includes/class-frontend.php:263
 #: includes/rest/class-rest-banner.php:149
 #: build/admin.js:438
-#: src/admin/components/banner/BannerEditor.jsx:71
+#: src/admin/components/banner/BannerEditor.jsx:73
 #: src/admin/components/cookies/CookieFilterBar.jsx:9
 #: src/admin/components/dashboard/ActiveCookiesCard.jsx:33
-#: build/admin.js:43513
-#: build/admin.js:44331
-#: build/admin.js:47046
+#: build/admin.js:43650
+#: build/admin.js:44664
+#: build/admin.js:47552
 msgid "Functional"
 msgstr ""
 
@@ -208,12 +208,12 @@ msgstr ""
 #: includes/class-frontend.php:267
 #: includes/rest/class-rest-banner.php:153
 #: build/admin.js:438
-#: src/admin/components/banner/BannerEditor.jsx:72
+#: src/admin/components/banner/BannerEditor.jsx:74
 #: src/admin/components/cookies/CookieFilterBar.jsx:10
 #: src/admin/components/dashboard/ActiveCookiesCard.jsx:35
-#: build/admin.js:43515
-#: build/admin.js:44332
-#: build/admin.js:47047
+#: build/admin.js:43652
+#: build/admin.js:44665
+#: build/admin.js:47553
 msgid "Marketing"
 msgstr ""
 
@@ -284,15 +284,15 @@ msgstr ""
 msgid "Privacy policy link configured"
 msgstr ""
 
-#: includes/rest/class-rest-dashboard.php:109
+#: includes/rest/class-rest-dashboard.php:110
 msgid "Scan run within the last 30 days"
 msgstr ""
 
-#: includes/rest/class-rest-dashboard.php:116
+#: includes/rest/class-rest-dashboard.php:117
 msgid "Consent expiry ≤ 13 months (CNIL)"
 msgstr ""
 
-#: includes/rest/class-rest-dashboard.php:123
+#: includes/rest/class-rest-dashboard.php:124
 msgid "Google Consent Mode v2 enabled"
 msgstr ""
 
@@ -313,28 +313,34 @@ msgid "No scan found."
 msgstr ""
 
 #: build/admin.js:438
+#: src/admin/api/client.js:90
+#: build/admin.js:42724
+msgid "Unexpected response from the server (not JSON)."
+msgstr ""
+
+#: build/admin.js:438
 #: src/admin/components/layout/Sidebar.jsx:114
-#: build/admin.js:42750
+#: build/admin.js:42887
 msgid "Consent Manager"
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/utils/time.js:12
 #: src/admin/utils/time.js:15
-#: build/admin.js:42815
-#: build/admin.js:42818
+#: build/admin.js:42952
+#: build/admin.js:42955
 msgid "Never"
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/utils/time.js:19
-#: build/admin.js:42822
+#: build/admin.js:42959
 msgid "Just now"
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/utils/time.js:20
-#: build/admin.js:42823
+#: build/admin.js:42960
 #, js-format
 msgid "%d second ago"
 msgid_plural "%d seconds ago"
@@ -343,7 +349,7 @@ msgstr[1] ""
 
 #: build/admin.js:438
 #: src/admin/utils/time.js:23
-#: build/admin.js:42826
+#: build/admin.js:42963
 #, js-format
 msgid "%d minute ago"
 msgid_plural "%d minutes ago"
@@ -352,7 +358,7 @@ msgstr[1] ""
 
 #: build/admin.js:438
 #: src/admin/utils/time.js:27
-#: build/admin.js:42830
+#: build/admin.js:42967
 #, js-format
 msgid "%d hour ago"
 msgid_plural "%d hours ago"
@@ -361,13 +367,13 @@ msgstr[1] ""
 
 #: build/admin.js:438
 #: src/admin/utils/time.js:29
-#: build/admin.js:42832
+#: build/admin.js:42969
 msgid "Yesterday"
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/utils/time.js:31
-#: build/admin.js:42834
+#: build/admin.js:42971
 #, js-format
 msgid "%d day ago"
 msgid_plural "%d days ago"
@@ -376,7 +382,7 @@ msgstr[1] ""
 
 #: build/admin.js:438
 #: src/admin/utils/time.js:33
-#: build/admin.js:42836
+#: build/admin.js:42973
 #, js-format
 msgid "%d month ago"
 msgid_plural "%d months ago"
@@ -385,7 +391,7 @@ msgstr[1] ""
 
 #: build/admin.js:438
 #: src/admin/utils/time.js:35
-#: build/admin.js:42838
+#: build/admin.js:42975
 #, js-format
 msgid "%d year ago"
 msgid_plural "%d years ago"
@@ -394,549 +400,555 @@ msgstr[1] ""
 
 #: build/admin.js:438
 #: src/admin/components/layout/TopBar.jsx:54
-#: build/admin.js:42894
+#: build/admin.js:43031
 msgid "Last Scan:"
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/components/layout/TopBar.jsx:127
-#: build/admin.js:42967
+#: build/admin.js:43104
 msgid "What's new"
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/components/layout/TopBar.jsx:127
-#: build/admin.js:42967
+#: build/admin.js:43104
 msgid "Up to date"
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/components/layout/TopBar.jsx:138
-#: build/admin.js:42978
+#: build/admin.js:43115
 msgid "No release notes available."
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/components/layout/TopBar.jsx:192
-#: build/admin.js:43032
+#: build/admin.js:43169
 msgid "Got it"
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/components/layout/TopBar.jsx:253
-#: build/admin.js:43093
+#: build/admin.js:43230
 msgid "Workspace"
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/components/dashboard/ComplianceGauge.jsx:5
-#: build/admin.js:43206
+#: build/admin.js:43343
 msgid "Strong"
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/components/dashboard/ComplianceGauge.jsx:6
-#: build/admin.js:43207
+#: build/admin.js:43344
 msgid "Fair"
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/components/dashboard/ComplianceGauge.jsx:7
-#: build/admin.js:43208
+#: build/admin.js:43345
 msgid "Weak"
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/components/dashboard/TotalConsentsCard.jsx:49
-#: build/admin.js:43363
-msgid "Total Consents"
+#: build/admin.js:43500
+msgid "Consents (Last 30 Days)"
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/components/dashboard/TotalConsentsCard.jsx:64
-#: build/admin.js:43378
+#: build/admin.js:43515
 msgid "Recent"
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/components/dashboard/TotalConsentsCard.jsx:64
-#: build/admin.js:43378
+#: build/admin.js:43515
 msgid "days vs earlier"
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/components/dashboard/TotalConsentsCard.jsx:64
-#: build/admin.js:43378
+#: build/admin.js:43515
 msgid "days"
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/components/dashboard/TotalConsentsCard.jsx:66
-#: build/admin.js:43380
+#: build/admin.js:43517
 msgid "Earlier period:"
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/components/dashboard/TotalConsentsCard.jsx:66
 #: src/admin/components/dashboard/TotalConsentsCard.jsx:67
-#: build/admin.js:43380
-#: build/admin.js:43381
+#: build/admin.js:43517
+#: build/admin.js:43518
 msgid "consents"
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/components/dashboard/TotalConsentsCard.jsx:67
-#: build/admin.js:43381
+#: build/admin.js:43518
 msgid "Recent period:"
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/components/dashboard/TotalConsentsCard.jsx:68
-#: build/admin.js:43382
+#: build/admin.js:43519
 msgid "Change:"
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/components/dashboard/TotalConsentsCard.jsx:100
-#: build/admin.js:43414
+#: build/admin.js:43551
 msgid "in last 7 days"
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/components/dashboard/TotalConsentsCard.jsx:103
-#: build/admin.js:43417
+#: build/admin.js:43554
 msgid "accept rate"
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/components/dashboard/ActiveCookiesCard.jsx:26
-#: build/admin.js:43506
+#: build/admin.js:43643
 msgid "Active Cookies"
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/components/cookies/CookieFilterBar.jsx:7
 #: src/admin/components/dashboard/ActiveCookiesCard.jsx:32
-#: build/admin.js:43512
-#: build/admin.js:44329
+#: build/admin.js:43649
+#: build/admin.js:44662
 msgid "Necessary"
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/components/dashboard/ActiveCookiesCard.jsx:62
-#: build/admin.js:43542
+#: build/admin.js:43679
 msgid "View Detailed List"
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/components/dashboard/RecentActivity.jsx:7
-#: build/admin.js:43574
+#: build/admin.js:43711
 msgid "Consent Given"
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/components/dashboard/RecentActivity.jsx:8
-#: build/admin.js:43575
+#: build/admin.js:43712
 msgid "Visitor accepted all cookies on"
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/components/dashboard/RecentActivity.jsx:14
-#: build/admin.js:43581
+#: build/admin.js:43718
 msgid "Consent Declined"
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/components/dashboard/RecentActivity.jsx:15
-#: build/admin.js:43582
+#: build/admin.js:43719
 msgid "Visitor declined all cookies on"
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/components/dashboard/RecentActivity.jsx:21
-#: build/admin.js:43588
+#: build/admin.js:43725
 msgid "Custom Preferences"
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/components/dashboard/RecentActivity.jsx:22
-#: build/admin.js:43589
+#: build/admin.js:43726
 msgid "Visitor customized settings on"
 msgstr ""
 
 #: build/admin.js:438
 #: build/admin.js:440
 #: src/admin/components/dashboard/RecentActivity.jsx:54
-#: src/admin/pages/ScanHistory.jsx:596
-#: build/admin.js:43621
-#: build/admin.js:49254
+#: src/admin/pages/ScanHistory.jsx:647
+#: build/admin.js:43758
+#: build/admin.js:49967
 msgid "Recent Activity"
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/components/dashboard/RecentActivity.jsx:65
-#: build/admin.js:43632
+#: build/admin.js:43769
 msgid "Consent Events"
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/components/dashboard/RecentActivity.jsx:95
-#: build/admin.js:43662
+#: build/admin.js:43799
 msgid "No consent activity yet. Events will appear here once visitors interact with the banner."
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/components/dashboard/ScanCTA.jsx:71
 #: src/admin/hooks/useScanner.js:45
-#: build/admin.js:43785
-#: build/admin.js:43983
+#: build/admin.js:43922
+#: build/admin.js:44120
 msgid "Scanning…"
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/hooks/useScanner.js:46
-#: build/admin.js:43786
+#: build/admin.js:43923
 msgid "Crawling pages and detecting cookies. This usually takes 5–30 seconds."
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/hooks/useScanner.js:73
-#: build/admin.js:43813
+#: build/admin.js:43950
 msgid "Basic scan complete"
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/hooks/useScanner.js:74
-#: build/admin.js:43814
+#: build/admin.js:43951
 msgid "Now detecting JS trackers, pixels, and storage entries…"
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/hooks/useScanner.js:103
 #: src/admin/hooks/useScanner.js:156
-#: build/admin.js:43843
-#: build/admin.js:43896
+#: build/admin.js:43980
+#: build/admin.js:44033
 msgid "Scan failed"
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/hooks/useScanner.js:104
-#: build/admin.js:43844
+#: build/admin.js:43981
 msgid "Some scan phases did not finish. Check the WordPress error log."
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/hooks/useScanner.js:114
-#: build/admin.js:43854
+#: build/admin.js:43991
 msgid "Scan complete"
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/hooks/useScanner.js:115
-#: build/admin.js:43855
+#: build/admin.js:43992
 msgid "All cookies, trackers, and storage entries have been detected and added to your inventory."
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/hooks/useScanner.js:157
-#: build/admin.js:43897
+#: build/admin.js:44034
 msgid "An unexpected error occurred. Check the WordPress error log."
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/components/dashboard/ScanCTA.jsx:48
-#: build/admin.js:43960
+#: build/admin.js:44097
 msgid "Scan Website"
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/components/dashboard/ScanCTA.jsx:51
-#: build/admin.js:43963
+#: build/admin.js:44100
 msgid "Instantly audit your site for new tracking scripts and cookies to stay compliant."
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/components/dashboard/ScanCTA.jsx:71
-#: build/admin.js:43983
+#: build/admin.js:44120
 msgid "Start New Scan"
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/components/dashboard/ComplianceChecklist.jsx:18
-#: build/admin.js:44006
+#: build/admin.js:44143
 msgid "Consent banner is disabled — visitors do not see the popup"
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/components/dashboard/ComplianceChecklist.jsx:19
-#: build/admin.js:44007
+#: build/admin.js:44144
 msgid "Consent mode is Log Only — tracking scripts may load before consent"
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/components/dashboard/ComplianceChecklist.jsx:20
-#: build/admin.js:44008
+#: build/admin.js:44145
 msgid "Some cookies need categorization"
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/components/dashboard/ComplianceChecklist.jsx:21
-#: build/admin.js:44009
+#: build/admin.js:44146
 msgid "No privacy policy URL set in the banner"
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/components/dashboard/ComplianceChecklist.jsx:22
-#: build/admin.js:44010
+#: build/admin.js:44147
 msgid "No scan has been run in the last 30 days"
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/components/dashboard/ComplianceChecklist.jsx:23
-#: build/admin.js:44011
+#: build/admin.js:44148
 msgid "Consent expiry exceeds the 13-month CNIL ceiling"
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/components/dashboard/ComplianceChecklist.jsx:24
-#: build/admin.js:44012
+#: build/admin.js:44149
 msgid "Google Consent Mode v2 is not enabled"
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/components/dashboard/ComplianceChecklist.jsx:106
-#: build/admin.js:44094
+#: build/admin.js:44231
 msgid "Compliance Checklist"
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/components/dashboard/ComplianceChecklist.jsx:121
-#: build/admin.js:44109
+#: build/admin.js:44246
 msgid "of"
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/components/dashboard/ComplianceChecklist.jsx:121
-#: build/admin.js:44109
+#: build/admin.js:44246
 msgid "passed"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/Dashboard.jsx:34
-#: build/admin.js:44177
+#: src/admin/pages/Dashboard.jsx:26
+#: build/admin.js:44510
 #, js-format
 msgid "Failed to load dashboard: %s"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/Dashboard.jsx:51
-#: build/admin.js:44194
+#: src/admin/pages/Dashboard.jsx:43
+#: build/admin.js:44527
 msgid "Overview of your consent management and cookie compliance"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/Dashboard.jsx:65
-#: build/admin.js:44208
+#: src/admin/pages/Dashboard.jsx:57
+#: build/admin.js:44541
 msgid "Your consent banner is disabled"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/Dashboard.jsx:68
-#: build/admin.js:44211
+#: src/admin/pages/Dashboard.jsx:60
+#: build/admin.js:44544
 msgid "Visitors do not see the popup yet. Review your banner design and consent behavior, then turn it on."
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/Dashboard.jsx:81
-#: build/admin.js:44224
+#: src/admin/pages/Dashboard.jsx:73
+#: build/admin.js:44557
 msgid "Enable banner in Settings"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/Dashboard.jsx:103
-#: build/admin.js:44246
+#: src/admin/pages/Dashboard.jsx:95
+#: build/admin.js:44579
 msgid "Compliance Score"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/Dashboard.jsx:147
-#: build/admin.js:44290
+#: src/admin/pages/Dashboard.jsx:139
+#: build/admin.js:44623
 msgid "Loading compliance data…"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/Dashboard.jsx:151
-#: build/admin.js:44294
+#: src/admin/pages/Dashboard.jsx:143
+#: build/admin.js:44627
 msgid "All compliance checks passed. Your site meets current GDPR/CCPA requirements."
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/Dashboard.jsx:154
-#: build/admin.js:44297
+#: src/admin/pages/Dashboard.jsx:146
+#: build/admin.js:44630
 #, js-format
 msgid "Your site is %d%% compliant. 1 item needs attention — see the checklist below."
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/Dashboard.jsx:156
-#: build/admin.js:44299
+#: src/admin/pages/Dashboard.jsx:148
+#: build/admin.js:44632
 #, js-format
 msgid "Your site is %d%% compliant. %d items need attention — see the checklist below."
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/components/cookies/CookieFilterBar.jsx:6
-#: build/admin.js:44328
+#: build/admin.js:44661
 msgid "All"
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/components/cookies/CookieFilterBar.jsx:8
-#: build/admin.js:44330
+#: build/admin.js:44663
 msgid "Analytical"
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/components/cookies/CookieFilterBar.jsx:11
 #: src/admin/components/cookies/StatsCards.jsx:155
-#: build/admin.js:44333
-#: build/admin.js:46432
+#: build/admin.js:44666
+#: build/admin.js:46819
 msgid "Uncategorized"
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/components/cookies/CookieFilterBar.jsx:26
-#: build/admin.js:44348
+#: build/admin.js:44681
 msgid "Search by name or provider..."
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/components/cookies/CookieFilterBar.jsx:45
-#: build/admin.js:44367
+#: build/admin.js:44700
 msgid "Category:"
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/components/cookies/CookieTable.jsx:96
-#: build/admin.js:44491
+#: build/admin.js:44824
 msgid "3RD PARTY DOMAIN"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/components/cookies/CookieTable.jsx:162
-#: build/admin.js:44557
+#: src/admin/components/cookies/CookieTable.jsx:166
+#: build/admin.js:44894
 msgid "Select all"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/components/cookies/CookieTable.jsx:165
-#: build/admin.js:44560
+#: src/admin/components/cookies/CookieTable.jsx:169
+#: build/admin.js:44897
 msgid "Name"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/components/cookies/CookieTable.jsx:166
-#: build/admin.js:44561
+#: src/admin/components/cookies/CookieTable.jsx:170
+#: build/admin.js:44898
 msgid "Provider"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/components/cookies/CookieTable.jsx:167
-#: build/admin.js:44562
+#: src/admin/components/cookies/CookieTable.jsx:171
+#: build/admin.js:44899
 msgid "Category"
 msgstr ""
 
 #: build/admin.js:438
 #: build/admin.js:440
-#: src/admin/components/cookies/CookieTable.jsx:168
-#: src/admin/pages/ScanHistory.jsx:644
-#: src/admin/pages/ScanHistory.jsx:737
-#: build/admin.js:44563
-#: build/admin.js:49302
-#: build/admin.js:49395
+#: src/admin/components/cookies/CookieTable.jsx:172
+#: src/admin/pages/ScanHistory.jsx:695
+#: src/admin/pages/ScanHistory.jsx:787
+#: build/admin.js:44900
+#: build/admin.js:50015
+#: build/admin.js:50107
 msgid "Duration"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/components/banner/BannerEditor.jsx:110
-#: src/admin/components/cookies/CookieTable.jsx:169
-#: build/admin.js:44564
-#: build/admin.js:47085
+#: src/admin/components/banner/BannerEditor.jsx:112
+#: src/admin/components/cookies/CookieTable.jsx:173
+#: build/admin.js:44901
+#: build/admin.js:47591
 msgid "Description"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/components/cookies/CookieTable.jsx:170
-#: build/admin.js:44565
+#: src/admin/components/cookies/CookieTable.jsx:174
+#: build/admin.js:44902
 msgid "Actions"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/components/cookies/CookieTable.jsx:178
-#: build/admin.js:44573
+#: src/admin/components/cookies/CookieTable.jsx:192
+#: build/admin.js:44920
+msgid "No cookies match your search or filter."
+msgstr ""
+
+#: build/admin.js:438
+#: src/admin/components/cookies/CookieTable.jsx:193
+#: build/admin.js:44921
 msgid "No cookies yet. Add one manually or run a scan."
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/components/cookies/CookieTable.jsx:194
-#: build/admin.js:44589
+#: src/admin/components/cookies/CookieTable.jsx:209
+#: build/admin.js:44937
 #, js-format
 msgid "Select %s"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/components/cookies/CookieTable.jsx:213
-#: build/admin.js:44608
+#: src/admin/components/cookies/CookieTable.jsx:228
+#: build/admin.js:44956
 #, js-format
 msgid "This cookie was manually assigned to the %s category."
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/components/cookies/CookieTable.jsx:216
-#: build/admin.js:44611
+#: src/admin/components/cookies/CookieTable.jsx:231
+#: build/admin.js:44959
 msgid "This cookie category was manually assigned."
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/components/cookies/CookieTable.jsx:242
-#: build/admin.js:44637
+#: src/admin/components/cookies/CookieTable.jsx:257
+#: build/admin.js:44985
 msgid "MANUAL"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/components/cookies/CookieTable.jsx:247
-#: build/admin.js:44642
+#: src/admin/components/cookies/CookieTable.jsx:262
+#: build/admin.js:44990
 msgid "This category was automatically applied from your saved manual cookie categories. You can clear saved categories from Settings if needed."
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/components/cookies/CookieTable.jsx:273
-#: build/admin.js:44668
+#: src/admin/components/cookies/CookieTable.jsx:288
+#: build/admin.js:45016
 msgid "Saved Category"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/components/cookies/CookieTable.jsx:283
-#: build/admin.js:44678
+#: src/admin/components/cookies/CookieTable.jsx:298
+#: build/admin.js:45026
 #, js-format
 msgid "Detected: %s"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/components/cookies/CookieTable.jsx:314
-#: build/admin.js:44709
+#: src/admin/components/cookies/CookieTable.jsx:329
+#: build/admin.js:45057
 msgid "Edit"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/components/cookies/CookieTable.jsx:321
-#: build/admin.js:44716
+#: src/admin/components/cookies/CookieTable.jsx:336
+#: build/admin.js:45064
 msgid "Delete"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/components/cookies/CookieTable.jsx:342
-#: build/admin.js:44737
+#: src/admin/components/cookies/CookieTable.jsx:360
+#: build/admin.js:45088
 #, js-format
 msgid "Showing %1$d of %2$d cookie"
 msgid_plural "Showing %1$d of %2$d cookies"
@@ -945,57 +957,57 @@ msgstr[1] ""
 
 #: build/admin.js:438
 #: src/admin/utils/cachePurgeNotice.js:28
-#: build/admin.js:46237
+#: build/admin.js:46624
 msgid "Cache purge recommended"
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/utils/cachePurgeNotice.js:29
-#: build/admin.js:46238
+#: build/admin.js:46625
 msgid "CookieRay settings were updated. If you use a cache plugin, please purge your site cache to apply the latest consent behavior."
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/components/cookies/StatsCards.jsx:53
-#: build/admin.js:46330
+#: build/admin.js:46717
 msgid "Compliance Status"
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/components/cookies/StatsCards.jsx:56
-#: build/admin.js:46333
+#: build/admin.js:46720
 #, js-format
 msgid "%d%% of cookies have detailed descriptions"
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/components/cookies/StatsCards.jsx:88
-#: build/admin.js:46365
+#: build/admin.js:46752
 msgid "Auto-Categorization"
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/components/cookies/StatsCards.jsx:91
-#: build/admin.js:46368
+#: build/admin.js:46755
 #, js-format
 msgid "Enabled for %1$d out of %2$d detected cookies"
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/components/cookies/StatsCards.jsx:112
-#: build/admin.js:46389
+#: build/admin.js:46776
 msgid "Run Scan"
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/components/cookies/StatsCards.jsx:126
-#: build/admin.js:46403
+#: build/admin.js:46790
 msgid "All cookies are categorized — nothing to review."
 msgstr ""
 
 #: build/admin.js:438
 #: src/admin/components/cookies/StatsCards.jsx:131
-#: build/admin.js:46408
+#: build/admin.js:46795
 #, js-format
 msgid "%d unknown cookie. Blocked before consent. After consent treated as Marketing. Re-categorize site-essential ones as Necessary."
 msgid_plural "%d unknown cookies. Blocked before consent. After consent treated as Marketing. Re-categorize site-essential ones as Necessary."
@@ -1004,7 +1016,7 @@ msgstr[1] ""
 
 #: build/admin.js:438
 #: src/admin/components/cookies/StatsCards.jsx:140
-#: build/admin.js:46417
+#: build/admin.js:46804
 #, js-format
 msgid "%d unknown cookie. Always blocked until categorized. Re-categorize site-essential ones as Necessary."
 msgid_plural "%d unknown cookies. Always blocked until categorized. Re-categorize site-essential ones as Necessary."
@@ -1013,1846 +1025,1886 @@ msgstr[1] ""
 
 #: build/admin.js:438
 #: src/admin/components/cookies/StatsCards.jsx:176
-#: build/admin.js:46453
+#: build/admin.js:46840
 msgid "Review Now"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/CookieInventory.jsx:50
-#: build/admin.js:46611
+#: src/admin/pages/CookieInventory.jsx:54
+#: build/admin.js:47028
 msgid "Cookie updated"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/CookieInventory.jsx:53
-#: build/admin.js:46614
+#: src/admin/pages/CookieInventory.jsx:57
+#: build/admin.js:47031
 msgid "Cookie added"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/CookieInventory.jsx:58
-#: build/admin.js:46619
+#: src/admin/pages/CookieInventory.jsx:62
+#: build/admin.js:47036
 msgid "Action failed"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/CookieInventory.jsx:63
-#: build/admin.js:46624
+#: src/admin/pages/CookieInventory.jsx:67
+#: build/admin.js:47041
 #, js-format
 msgid "Delete cookie \"%s\"?"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/CookieInventory.jsx:66
-#: build/admin.js:46627
+#: src/admin/pages/CookieInventory.jsx:70
+#: build/admin.js:47044
 msgid "Cookie deleted"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/CookieInventory.jsx:68
-#: build/admin.js:46629
+#: src/admin/pages/CookieInventory.jsx:72
+#: build/admin.js:47046
 msgid "Delete failed"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/CookieInventory.jsx:74
-#: build/admin.js:46635
+#: src/admin/pages/CookieInventory.jsx:78
+#: build/admin.js:47052
 #, js-format
 msgid "Delete %d selected cookie(s)?"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/CookieInventory.jsx:80
-#: src/admin/pages/CookieInventory.jsx:130
-#: build/admin.js:46641
-#: build/admin.js:46691
+#: src/admin/pages/CookieInventory.jsx:84
+#: src/admin/pages/CookieInventory.jsx:134
+#: build/admin.js:47058
+#: build/admin.js:47108
 #, js-format
 msgid "Deleted %d cookies"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/CookieInventory.jsx:82
-#: src/admin/pages/CookieInventory.jsx:108
-#: src/admin/pages/CookieInventory.jsx:134
-#: build/admin.js:46643
-#: build/admin.js:46669
-#: build/admin.js:46695
+#: src/admin/pages/CookieInventory.jsx:86
+#: src/admin/pages/CookieInventory.jsx:112
+#: src/admin/pages/CookieInventory.jsx:138
+#: build/admin.js:47060
+#: build/admin.js:47086
+#: build/admin.js:47112
 msgid "Bulk delete failed"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/CookieInventory.jsx:89
-#: build/admin.js:46650
+#: src/admin/pages/CookieInventory.jsx:93
+#: build/admin.js:47067
 msgid "Delete every uncategorized cookie across the entire inventory (all pages)? This cannot be undone."
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/CookieInventory.jsx:104
-#: build/admin.js:46665
+#: src/admin/pages/CookieInventory.jsx:108
+#: build/admin.js:47082
 #, js-format
 msgid "Deleted %d uncategorized cookies"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/CookieInventory.jsx:105
-#: build/admin.js:46666
+#: src/admin/pages/CookieInventory.jsx:109
+#: build/admin.js:47083
 msgid "No uncategorized cookies found."
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/CookieInventory.jsx:115
-#: build/admin.js:46676
+#: src/admin/pages/CookieInventory.jsx:119
+#: build/admin.js:47093
 msgid "Delete EVERY cookie in the inventory across all pages? Saved manual classifications are kept (clear them separately under Settings). This cannot be undone."
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/CookieInventory.jsx:131
-#: build/admin.js:46692
+#: src/admin/pages/CookieInventory.jsx:135
+#: build/admin.js:47109
 msgid "Inventory was already empty."
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/CookieInventory.jsx:158
-#: build/admin.js:46719
+#: src/admin/pages/CookieInventory.jsx:162
+#: build/admin.js:47136
 msgid "Manage and categorize detected tracking scripts. These definitions are used to automatically populate your front-end cookie preference center."
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/CookieInventory.jsx:170
-#: build/admin.js:46731
+#: src/admin/pages/CookieInventory.jsx:174
+#: build/admin.js:47148
 msgid "Bulk Actions"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/CookieInventory.jsx:175
-#: build/admin.js:46736
+#: src/admin/pages/CookieInventory.jsx:179
+#: build/admin.js:47153
 msgid "Run new scan"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/CookieInventory.jsx:185
-#: build/admin.js:46746
+#: src/admin/pages/CookieInventory.jsx:189
+#: build/admin.js:47163
 #, js-format
 msgid "Delete selected (%d)"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/CookieInventory.jsx:186
-#: build/admin.js:46747
+#: src/admin/pages/CookieInventory.jsx:190
+#: build/admin.js:47164
 msgid "Delete selected (visible)"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/CookieInventory.jsx:193
-#: build/admin.js:46754
+#: src/admin/pages/CookieInventory.jsx:197
+#: build/admin.js:47171
 msgid "Delete all uncategorized"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/CookieInventory.jsx:200
-#: build/admin.js:46761
+#: src/admin/pages/CookieInventory.jsx:204
+#: build/admin.js:47178
 msgid "Delete all cookies"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/CookieInventory.jsx:211
-#: build/admin.js:46772
+#: src/admin/pages/CookieInventory.jsx:215
+#: build/admin.js:47189
 msgid "Manual Add"
 msgstr ""
 
 #: build/admin.js:438
-#: build/admin.js:440
-#: src/admin/pages/ConsentLogs.jsx:500
-#: src/admin/pages/CookieInventory.jsx:233
-#: src/admin/pages/ScanHistory.jsx:661
-#: src/admin/pages/ScanHistory.jsx:746
-#: build/admin.js:46794
-#: build/admin.js:48313
-#: build/admin.js:49319
-#: build/admin.js:49404
-msgid "Loading…"
+#: src/admin/components/shared/LoadError.jsx:16
+#: build/admin.js:47266
+msgid "Could not load this page"
+msgstr ""
+
+#. translators: %s: error message
+#: build/admin.js:438
+#: src/admin/components/shared/LoadError.jsx:21
+#: build/admin.js:47271
+#, js-format
+msgid "The server returned an error: %s"
+msgstr ""
+
+#: build/admin.js:438
+#: src/admin/components/shared/LoadError.jsx:22
+#: build/admin.js:47272
+msgid "Unknown error"
+msgstr ""
+
+#: build/admin.js:438
+#: src/admin/components/shared/LoadError.jsx:32
+#: build/admin.js:47282
+msgid "Try again"
+msgstr ""
+
+#: build/admin.js:438
+#: src/admin/pro/components/ProLearnMore.jsx:20
+#: build/admin.js:47475
+msgid "Learn more about this Pro feature →"
 msgstr ""
 
 #: build/admin.js:438
 #: build/admin.js:440
 #: build/admin.js:445
-#: src/admin/components/banner/BannerEditor.jsx:29
-#: src/admin/pages/License.jsx:117
-#: src/admin/pages/ScanHistory.jsx:167
-#: src/admin/pages/Settings.jsx:114
-#: src/admin/pro/components/GeoTargetingSection.jsx:229
+#: src/admin/components/banner/BannerEditor.jsx:31
+#: src/admin/pages/License.jsx:124
+#: src/admin/pages/ScanHistory.jsx:201
+#: src/admin/pages/Settings.jsx:115
+#: src/admin/pro/components/GeoTargetingSection.jsx:231
 #: src/admin/pro/components/LicenseSection.jsx:43
-#: src/admin/pro/components/TrustBadgeSection.jsx:50
-#: build/admin.js:47004
-#: build/admin.js:48825
-#: build/admin.js:49755
-#: build/admin.js:49944
-#: build/admin.js:50672
-#: build/admin.js:51467
-#: build/admin.js:51757
+#: src/admin/pro/components/TrustBadgeSection.jsx:52
+#: build/admin.js:47510
+#: build/admin.js:49521
+#: build/admin.js:50473
+#: build/admin.js:50665
+#: build/admin.js:51395
+#: build/admin.js:52336
+#: build/admin.js:52646
 msgid "Pro"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/components/banner/BannerEditor.jsx:76
-#: build/admin.js:47051
+#: src/admin/components/banner/BannerEditor.jsx:78
+#: build/admin.js:47557
 msgid "Sharp"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/components/banner/BannerEditor.jsx:77
-#: build/admin.js:47052
+#: src/admin/components/banner/BannerEditor.jsx:79
+#: build/admin.js:47558
 msgid "Rounded"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/components/banner/BannerEditor.jsx:78
-#: build/admin.js:47053
+#: src/admin/components/banner/BannerEditor.jsx:80
+#: build/admin.js:47559
 msgid "Pill"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/components/banner/BannerEditor.jsx:104
-#: build/admin.js:47079
+#: src/admin/components/banner/BannerEditor.jsx:106
+#: build/admin.js:47585
 msgid "Banner Content"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/components/banner/BannerEditor.jsx:106
-#: build/admin.js:47081
+#: src/admin/components/banner/BannerEditor.jsx:108
+#: build/admin.js:47587
 msgid "Headline"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/components/banner/BannerEditor.jsx:120
-#: build/admin.js:47095
+#: src/admin/components/banner/BannerEditor.jsx:122
+#: build/admin.js:47601
 msgid "Show privacy policy link"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/components/banner/BannerEditor.jsx:140
-#: build/admin.js:47115
+#: src/admin/components/banner/BannerEditor.jsx:142
+#: build/admin.js:47621
 msgid "Privacy Policy Link Text"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/components/banner/BannerEditor.jsx:142
-#: build/admin.js:47117
+#: src/admin/components/banner/BannerEditor.jsx:144
+#: build/admin.js:47623
 msgid "Read our Privacy Policy"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/components/banner/BannerEditor.jsx:148
-#: build/admin.js:47123
+#: src/admin/components/banner/BannerEditor.jsx:150
+#: build/admin.js:47629
 msgid "Privacy Policy URL"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/components/banner/BannerEditor.jsx:160
-#: build/admin.js:47135
+#: src/admin/components/banner/BannerEditor.jsx:162
+#: build/admin.js:47641
 msgid "Visual Style"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/components/banner/BannerEditor.jsx:162
-#: build/admin.js:47137
+#: src/admin/components/banner/BannerEditor.jsx:164
+#: build/admin.js:47643
 msgid "Layout"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/components/banner/BannerEditor.jsx:168
-#: build/admin.js:47143
+#: src/admin/components/banner/BannerEditor.jsx:170
+#: build/admin.js:47649
 msgid "Card"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/components/banner/BannerEditor.jsx:169
-#: build/admin.js:47144
+#: src/admin/components/banner/BannerEditor.jsx:171
+#: build/admin.js:47650
 msgid "Bar"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/components/banner/BannerEditor.jsx:178
-#: build/admin.js:47153
+#: src/admin/components/banner/BannerEditor.jsx:180
+#: build/admin.js:47659
 msgid "Primary Color"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/components/banner/BannerEditor.jsx:182
-#: build/admin.js:47157
+#: src/admin/components/banner/BannerEditor.jsx:184
+#: build/admin.js:47663
 msgid "Accent Color"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/components/banner/BannerEditor.jsx:186
-#: build/admin.js:47161
+#: src/admin/components/banner/BannerEditor.jsx:188
+#: build/admin.js:47667
 msgid "Text Color"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/components/banner/BannerEditor.jsx:191
-#: build/admin.js:47166
+#: src/admin/components/banner/BannerEditor.jsx:193
+#: build/admin.js:47672
 msgid "Corner Radius"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/components/banner/BannerEditor.jsx:205
-#: build/admin.js:47180
+#: src/admin/components/banner/BannerEditor.jsx:207
+#: build/admin.js:47686
 msgid "Buttons"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/components/banner/BannerEditor.jsx:207
-#: build/admin.js:47182
+#: src/admin/components/banner/BannerEditor.jsx:209
+#: build/admin.js:47688
 msgid "Accept Text"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/components/banner/BannerEditor.jsx:211
-#: build/admin.js:47186
+#: src/admin/components/banner/BannerEditor.jsx:213
+#: build/admin.js:47692
 msgid "Decline Text"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/components/banner/BannerEditor.jsx:215
-#: build/admin.js:47190
+#: src/admin/components/banner/BannerEditor.jsx:217
+#: build/admin.js:47696
 msgid "Preferences Text"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/components/banner/BannerEditor.jsx:220
-#: build/admin.js:47195
+#: src/admin/components/banner/BannerEditor.jsx:222
+#: build/admin.js:47701
 msgid "Show decline button"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/components/banner/BannerEditor.jsx:229
-#: build/admin.js:47204
+#: src/admin/components/banner/BannerEditor.jsx:231
+#: build/admin.js:47710
 msgid "Show preferences button"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/components/banner/BannerEditor.jsx:239
-#: build/admin.js:47214
+#: src/admin/components/banner/BannerEditor.jsx:241
+#: build/admin.js:47720
 msgid "Positioning"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/components/banner/BannerEditor.jsx:243
-#: build/admin.js:47218
+#: src/admin/components/banner/BannerEditor.jsx:245
+#: build/admin.js:47724
 msgid "Overlay Background"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/components/banner/BannerEditor.jsx:253
-#: build/admin.js:47228
+#: src/admin/components/banner/BannerEditor.jsx:255
+#: build/admin.js:47734
 msgid "Cookie Categories"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/components/banner/BannerEditor.jsx:266
-#: build/admin.js:47241
+#: src/admin/components/banner/BannerEditor.jsx:268
+#: build/admin.js:47747
 msgid "Description shown to visitors"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/components/banner/BannerEditor.jsx:275
-#: build/admin.js:47250
+#: src/admin/components/banner/BannerEditor.jsx:277
+#: build/admin.js:47756
 msgid "Advanced"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/components/banner/BannerEditor.jsx:278
-#: src/admin/components/banner/BannerEditor.jsx:294
-#: build/admin.js:47253
-#: build/admin.js:47269
+#: build/admin.js:445
+#: src/admin/components/banner/BannerEditor.jsx:280
+#: src/admin/components/banner/BannerEditor.jsx:297
+#: src/admin/pages/License.jsx:50
+#: build/admin.js:47759
+#: build/admin.js:47776
+#: build/admin.js:52572
 msgid "Custom CSS"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/components/banner/BannerEditor.jsx:304
-#: build/admin.js:47279
+#: src/admin/components/banner/BannerEditor.jsx:307
+#: build/admin.js:47786
 msgid "Applied on the live site only, targeting .cookieray-banner and related classes. Not reflected in this preview."
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/components/banner/BannerEditor.jsx:288
-#: build/admin.js:47263
+#: src/admin/components/banner/BannerEditor.jsx:290
+#: build/admin.js:47769
 msgid "A Pro license is required to use custom CSS. Upgrade or reactivate Pro to unlock this feature."
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/BannerDesign.jsx:65
-#: build/admin.js:47708
+#: src/admin/pages/BannerDesign.jsx:167
+#: build/admin.js:48317
 msgid "Banner settings saved"
 msgstr ""
 
 #: build/admin.js:438
 #: build/admin.js:445
-#: src/admin/pages/BannerDesign.jsx:67
-#: src/admin/pages/Settings.jsx:472
-#: build/admin.js:47710
-#: build/admin.js:51030
+#: src/admin/pages/BannerDesign.jsx:169
+#: src/admin/pages/Settings.jsx:481
+#: build/admin.js:48319
+#: build/admin.js:51761
 msgid "Save failed"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/BannerDesign.jsx:99
-#: build/admin.js:47742
+#: src/admin/pages/BannerDesign.jsx:201
+#: build/admin.js:48351
 msgid "Customize your visitor experience. Craft a consent banner that matches your brand's visual identity and ethical standards."
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/BannerDesign.jsx:116
-#: build/admin.js:47759
+#: src/admin/pages/BannerDesign.jsx:218
+#: build/admin.js:48368
 msgid "Reset to Default"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/BannerDesign.jsx:119
-#: build/admin.js:47762
+#: src/admin/pages/BannerDesign.jsx:221
+#: build/admin.js:48371
 msgid "Save"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/BannerDesign.jsx:137
-#: build/admin.js:47780
+#: src/admin/pages/BannerDesign.jsx:239
+#: build/admin.js:48389
 msgid "Live Preview"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ConsentLogs.jsx:39
-#: build/admin.js:47852
+#: src/admin/pages/ConsentLogs.jsx:41
+#: build/admin.js:48464
 msgid "ACCEPTED ALL"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ConsentLogs.jsx:46
-#: build/admin.js:47859
+#: src/admin/pages/ConsentLogs.jsx:48
+#: build/admin.js:48471
 msgid "REJECTED ALL"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ConsentLogs.jsx:53
-#: build/admin.js:47866
+#: src/admin/pages/ConsentLogs.jsx:55
+#: build/admin.js:48478
 msgid "CUSTOM"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ConsentLogs.jsx:98
-#: build/admin.js:47911
+#: src/admin/pages/ConsentLogs.jsx:100
+#: build/admin.js:48523
 msgid "Consent Receipt"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ConsentLogs.jsx:103
-#: build/admin.js:47916
+#: src/admin/pages/ConsentLogs.jsx:105
+#: build/admin.js:48528
 msgid "COOKIERAY COMPLIANCE AUDIT TRAIL"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ConsentLogs.jsx:128
-#: build/admin.js:47941
+#: src/admin/pages/ConsentLogs.jsx:130
+#: build/admin.js:48553
 msgid "LOGGED AT"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ConsentLogs.jsx:129
-#: build/admin.js:47942
+#: src/admin/pages/ConsentLogs.jsx:131
+#: build/admin.js:48554
 msgid "CONSENT ID"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ConsentLogs.jsx:132
-#: build/admin.js:47945
+#: src/admin/pages/ConsentLogs.jsx:134
+#: build/admin.js:48557
 msgid "USER ID (ANONYMIZED)"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ConsentLogs.jsx:133
-#: build/admin.js:47946
+#: src/admin/pages/ConsentLogs.jsx:135
+#: build/admin.js:48558
 msgid "COUNTRY"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ConsentLogs.jsx:136
-#: build/admin.js:47949
+#: src/admin/pages/ConsentLogs.jsx:138
+#: build/admin.js:48561
 msgid "PAGE URL"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ConsentLogs.jsx:179
-#: build/admin.js:47992
+#: src/admin/pages/ConsentLogs.jsx:181
+#: build/admin.js:48604
 msgid "CATEGORIES ACCEPTED"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ConsentLogs.jsx:220
-#: build/admin.js:48033
+#: src/admin/pages/ConsentLogs.jsx:222
+#: build/admin.js:48645
 #, js-format
 msgid "Generated on %s"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ConsentLogs.jsx:230
-#: build/admin.js:48043
+#: src/admin/pages/ConsentLogs.jsx:232
+#: build/admin.js:48655
 msgid "· CookieRay Plugin · Verifiable record for GDPR / CCPA compliance audits."
 msgstr ""
 
 #: build/admin.js:438
 #: build/admin.js:445
-#: src/admin/pages/ConsentLogs.jsx:319
-#: src/admin/pages/Settings.jsx:491
-#: build/admin.js:48132
-#: build/admin.js:51049
+#: src/admin/pages/ConsentLogs.jsx:326
+#: src/admin/pages/Settings.jsx:500
+#: build/admin.js:48749
+#: build/admin.js:51780
 msgid "Export failed"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ConsentLogs.jsx:330
-#: build/admin.js:48143
+#: src/admin/pages/ConsentLogs.jsx:337
+#: build/admin.js:48760
 msgid "Detailed compliance audit trail showing visitor interactions with your cookie consent banner. All data is anonymized and masked to comply with GDPR and CCPA standards."
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ConsentLogs.jsx:341
-#: build/admin.js:48154
+#: src/admin/pages/ConsentLogs.jsx:348
+#: build/admin.js:48771
 msgid "Export as CSV"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ConsentLogs.jsx:358
-#: build/admin.js:48171
+#: src/admin/pages/ConsentLogs.jsx:365
+#: build/admin.js:48788
 msgid "From"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ConsentLogs.jsx:379
-#: build/admin.js:48192
+#: src/admin/pages/ConsentLogs.jsx:386
+#: build/admin.js:48809
 msgid "To"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ConsentLogs.jsx:401
-#: src/admin/pages/ConsentLogs.jsx:491
-#: build/admin.js:48214
-#: build/admin.js:48304
+#: src/admin/pages/ConsentLogs.jsx:408
+#: src/admin/pages/ConsentLogs.jsx:498
+#: build/admin.js:48831
+#: build/admin.js:48921
 msgid "Consent Type"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ConsentLogs.jsx:404
-#: build/admin.js:48217
+#: src/admin/pages/ConsentLogs.jsx:411
+#: build/admin.js:48834
 msgid "All Types"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ConsentLogs.jsx:410
-#: build/admin.js:48223
+#: src/admin/pages/ConsentLogs.jsx:417
+#: build/admin.js:48840
 msgid "Accepted All"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ConsentLogs.jsx:411
-#: build/admin.js:48224
+#: src/admin/pages/ConsentLogs.jsx:418
+#: build/admin.js:48841
 msgid "Rejected All"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ConsentLogs.jsx:412
-#: build/admin.js:48225
+#: src/admin/pages/ConsentLogs.jsx:419
+#: build/admin.js:48842
 msgid "Custom Selection"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ConsentLogs.jsx:430
-#: build/admin.js:48243
+#: src/admin/pages/ConsentLogs.jsx:437
+#: build/admin.js:48860
 msgid "Search ID or URL"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ConsentLogs.jsx:432
-#: build/admin.js:48245
+#: src/admin/pages/ConsentLogs.jsx:439
+#: build/admin.js:48862
 msgid "Search logs..."
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ConsentLogs.jsx:463
-#: build/admin.js:48276
+#: src/admin/pages/ConsentLogs.jsx:470
+#: build/admin.js:48893
 msgid "Clear all filters"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ConsentLogs.jsx:489
-#: build/admin.js:48302
+#: src/admin/pages/ConsentLogs.jsx:496
+#: build/admin.js:48919
 msgid "Date / Time"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ConsentLogs.jsx:490
-#: build/admin.js:48303
+#: src/admin/pages/ConsentLogs.jsx:497
+#: build/admin.js:48920
 msgid "User ID (Anonymized)"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ConsentLogs.jsx:492
-#: src/admin/pages/ConsentLogs.jsx:687
-#: build/admin.js:48305
-#: build/admin.js:48500
+#: src/admin/pages/ConsentLogs.jsx:499
+#: src/admin/pages/ConsentLogs.jsx:703
+#: build/admin.js:48922
+#: build/admin.js:49126
 msgid "Page URL"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ConsentLogs.jsx:493
-#: build/admin.js:48306
+#: src/admin/pages/ConsentLogs.jsx:500
+#: build/admin.js:48923
 msgid "Action"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ConsentLogs.jsx:506
-#: build/admin.js:48319
+#: src/admin/pages/ConsentLogs.jsx:517
+#: build/admin.js:48940
+msgid "No consent logs match your filters."
+msgstr ""
+
+#: build/admin.js:438
+#: src/admin/pages/ConsentLogs.jsx:518
+#: build/admin.js:48941
 msgid "No consent logs found."
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ConsentLogs.jsx:571
-#: build/admin.js:48384
+#: src/admin/pages/ConsentLogs.jsx:583
+#: build/admin.js:49006
 msgid "View details"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ConsentLogs.jsx:581
-#: build/admin.js:48394
+#: src/admin/pages/ConsentLogs.jsx:593
+#: build/admin.js:49016
 msgid "Download PDF receipt"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ConsentLogs.jsx:612
-#: build/admin.js:48425
+#: src/admin/pages/ConsentLogs.jsx:627
+#: build/admin.js:49050
 #, js-format
 msgid "Showing %1$s to %2$s of %3$s logs"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ConsentLogs.jsx:670
-#: build/admin.js:48483
+#: src/admin/pages/ConsentLogs.jsx:686
+#: build/admin.js:49109
 msgid "Consent Log Details"
 msgstr ""
 
 #: build/admin.js:438
 #: build/admin.js:440
-#: src/admin/pages/ConsentLogs.jsx:678
-#: src/admin/pages/ScanHistory.jsx:479
-#: src/admin/pages/ScanHistory.jsx:702
-#: build/admin.js:48491
-#: build/admin.js:49137
-#: build/admin.js:49360
+#: src/admin/pages/ConsentLogs.jsx:694
+#: src/admin/pages/ScanHistory.jsx:530
+#: src/admin/pages/ScanHistory.jsx:752
+#: build/admin.js:49117
+#: build/admin.js:49850
+#: build/admin.js:50072
 msgid "Status"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ConsentLogs.jsx:683
-#: build/admin.js:48496
+#: src/admin/pages/ConsentLogs.jsx:699
+#: build/admin.js:49122
 msgid "Logged at"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ConsentLogs.jsx:684
-#: build/admin.js:48497
+#: src/admin/pages/ConsentLogs.jsx:700
+#: build/admin.js:49123
 msgid "User ID (anonymized)"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ConsentLogs.jsx:685
-#: build/admin.js:48498
+#: src/admin/pages/ConsentLogs.jsx:701
+#: build/admin.js:49124
 msgid "Consent ID"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ConsentLogs.jsx:686
-#: build/admin.js:48499
+#: src/admin/pages/ConsentLogs.jsx:702
+#: build/admin.js:49125
 msgid "Country"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ConsentLogs.jsx:690
-#: build/admin.js:48503
+#: src/admin/pages/ConsentLogs.jsx:706
+#: build/admin.js:49129
 msgid "Categories"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ScanHistory.jsx:58
-#: build/admin.js:48716
+#: src/admin/pages/ScanHistory.jsx:61
+#: build/admin.js:49381
 msgid "0 New"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ScanHistory.jsx:61
-#: build/admin.js:48719
+#: src/admin/pages/ScanHistory.jsx:64
+#: build/admin.js:49384
 #, js-format
 msgid "%d Found"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ScanHistory.jsx:63
-#: build/admin.js:48721
+#: src/admin/pages/ScanHistory.jsx:66
+#: build/admin.js:49386
 #, js-format
 msgid "%d New"
 msgstr ""
 
 #: build/admin.js:438
 #: build/admin.js:440
-#: src/admin/pages/ScanHistory.jsx:70
-#: src/admin/pages/ScanHistory.jsx:733
-#: build/admin.js:48728
-#: build/admin.js:49391
+#: src/admin/pages/ScanHistory.jsx:104
+#: src/admin/pages/ScanHistory.jsx:783
+#: build/admin.js:49424
+#: build/admin.js:50103
 msgid "Manual"
 msgstr ""
 
 #: build/admin.js:438
 #: build/admin.js:440
-#: src/admin/pages/ScanHistory.jsx:70
-#: src/admin/pages/ScanHistory.jsx:733
-#: build/admin.js:48728
-#: build/admin.js:49391
+#: src/admin/pages/ScanHistory.jsx:104
+#: src/admin/pages/ScanHistory.jsx:783
+#: build/admin.js:49424
+#: build/admin.js:50103
 msgid "Automated"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ScanHistory.jsx:111
-#: build/admin.js:48769
+#: src/admin/pages/ScanHistory.jsx:145
+#: build/admin.js:49465
 msgid "Failed"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ScanHistory.jsx:219
-#: build/admin.js:48877
+#: src/admin/pages/ScanHistory.jsx:253
+#: build/admin.js:49573
 msgid "ACTIVE"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ScanHistory.jsx:263
-#: build/admin.js:48921
+#: src/admin/pages/ScanHistory.jsx:297
+#: build/admin.js:49617
 msgid "Schedule Scan"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ScanHistory.jsx:269
-#: build/admin.js:48927
+#: src/admin/pages/ScanHistory.jsx:303
+#: build/admin.js:49623
 msgid "Maintain continuous compliance by automating your cookie discovery. Choose a frequency that fits your development cycle."
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ScanHistory.jsx:272
-#: build/admin.js:48930
+#: src/admin/pages/ScanHistory.jsx:306
+#: build/admin.js:49626
 msgid "Enable scheduled scanning"
 msgstr ""
 
 #: build/admin.js:438
 #: build/admin.js:445
-#: src/admin/pages/ScanHistory.jsx:281
-#: src/admin/pages/Settings.jsx:727
-#: build/admin.js:48939
-#: build/admin.js:51285
+#: src/admin/pages/ScanHistory.jsx:315
+#: src/admin/pages/Settings.jsx:736
+#: build/admin.js:49635
+#: build/admin.js:52016
 msgid "Scheduled scans paused — Pro license required."
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ScanHistory.jsx:286
-#: build/admin.js:48944
+#: src/admin/pages/ScanHistory.jsx:325
+#: build/admin.js:49645
 msgid "Daily Scan"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ScanHistory.jsx:287
-#: build/admin.js:48945
+#: src/admin/pages/ScanHistory.jsx:326
+#: build/admin.js:49646
 msgid "02:00 AM"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ScanHistory.jsx:294
-#: build/admin.js:48952
+#: src/admin/pages/ScanHistory.jsx:333
+#: build/admin.js:49653
 msgid "Weekly Scan"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ScanHistory.jsx:295
-#: build/admin.js:48953
+#: src/admin/pages/ScanHistory.jsx:334
+#: build/admin.js:49654
 msgid "Every Monday"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ScanHistory.jsx:302
-#: build/admin.js:48960
+#: src/admin/pages/ScanHistory.jsx:341
+#: build/admin.js:49661
 msgid "Monthly Scan"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ScanHistory.jsx:303
-#: build/admin.js:48961
+#: src/admin/pages/ScanHistory.jsx:342
+#: build/admin.js:49662
 msgid "1st of Month"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ScanHistory.jsx:315
-#: build/admin.js:48973
+#: src/admin/pages/ScanHistory.jsx:354
+#: build/admin.js:49674
 msgid "Available in CookieRay Pro"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ScanHistory.jsx:330
-#: build/admin.js:48988
+#: src/admin/pages/ScanHistory.jsx:369
+#: build/admin.js:49689
 msgid "Update Schedule"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ScanHistory.jsx:353
-#: build/admin.js:49011
+#: src/admin/pages/ScanHistory.jsx:392
+#: build/admin.js:49712
 msgid "Compliance Health"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ScanHistory.jsx:363
-#: build/admin.js:49021
+#: src/admin/pages/ScanHistory.jsx:402
+#: build/admin.js:49722
 msgid "Real-Time Metric"
 msgstr ""
 
 #: build/admin.js:438
 #: build/admin.js:440
-#: src/admin/pages/ScanHistory.jsx:420
-#: src/admin/pages/ScanHistory.jsx:484
-#: src/admin/pages/ScanHistory.jsx:738
-#: build/admin.js:49078
-#: build/admin.js:49142
-#: build/admin.js:49396
+#: src/admin/pages/ScanHistory.jsx:463
+#: src/admin/pages/ScanHistory.jsx:535
+#: src/admin/pages/ScanHistory.jsx:788
+#: build/admin.js:49783
+#: build/admin.js:49855
+#: build/admin.js:50108
 msgid "URLs Scanned"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ScanHistory.jsx:423
-#: build/admin.js:49081
+#: src/admin/pages/ScanHistory.jsx:469
+#: build/admin.js:49789
 msgid "Scans all site URLs: pages, posts, WooCommerce pages (cart, checkout, etc.), and login page. JS trackers, pixels & third-party scripts are detected automatically."
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ScanHistory.jsx:446
-#: build/admin.js:49104
+#: src/admin/pages/ScanHistory.jsx:493
+#: build/admin.js:49813
 msgid "Unclassified"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ScanHistory.jsx:454
-#: build/admin.js:49112
+#: src/admin/pages/ScanHistory.jsx:505
+#: build/admin.js:49825
 msgid "* Includes deep scan: JS trackers, pixels & third-party scripts detected automatically."
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ScanHistory.jsx:474
-#: build/admin.js:49132
+#: src/admin/pages/ScanHistory.jsx:525
+#: build/admin.js:49845
 msgid "No scans to export yet."
 msgstr ""
 
 #: build/admin.js:438
 #: build/admin.js:440
-#: src/admin/pages/ScanHistory.jsx:478
-#: src/admin/pages/ScanHistory.jsx:730
-#: build/admin.js:49136
-#: build/admin.js:49388
+#: src/admin/pages/ScanHistory.jsx:529
+#: src/admin/pages/ScanHistory.jsx:780
+#: build/admin.js:49849
+#: build/admin.js:50100
 msgid "Scan ID"
 msgstr ""
 
 #: build/admin.js:438
 #: build/admin.js:440
-#: src/admin/pages/ScanHistory.jsx:480
-#: src/admin/pages/ScanHistory.jsx:732
-#: build/admin.js:49138
-#: build/admin.js:49390
+#: src/admin/pages/ScanHistory.jsx:531
+#: src/admin/pages/ScanHistory.jsx:782
+#: build/admin.js:49851
+#: build/admin.js:50102
 msgid "Trigger"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ScanHistory.jsx:481
-#: build/admin.js:49139
+#: src/admin/pages/ScanHistory.jsx:532
+#: build/admin.js:49852
 msgid "Started At"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ScanHistory.jsx:482
-#: build/admin.js:49140
+#: src/admin/pages/ScanHistory.jsx:533
+#: build/admin.js:49853
 msgid "Completed At"
 msgstr ""
 
 #: build/admin.js:438
-#: src/admin/pages/ScanHistory.jsx:483
-#: build/admin.js:49141
+#: src/admin/pages/ScanHistory.jsx:534
+#: build/admin.js:49854
 msgid "Duration (s)"
 msgstr ""
 
 #: build/admin.js:438
 #: build/admin.js:440
-#: src/admin/pages/ScanHistory.jsx:485
-#: src/admin/pages/ScanHistory.jsx:739
-#: build/admin.js:49143
-#: build/admin.js:49397
+#: src/admin/pages/ScanHistory.jsx:536
+#: src/admin/pages/ScanHistory.jsx:789
+#: build/admin.js:49856
+#: build/admin.js:50109
 msgid "Cookies Found"
 msgstr ""
 
 #: build/admin.js:438
 #: build/admin.js:440
-#: src/admin/pages/ScanHistory.jsx:486
-#: src/admin/pages/ScanHistory.jsx:653
-#: src/admin/pages/ScanHistory.jsx:740
-#: build/admin.js:49144
-#: build/admin.js:49311
-#: build/admin.js:49398
+#: src/admin/pages/ScanHistory.jsx:537
+#: src/admin/pages/ScanHistory.jsx:704
+#: src/admin/pages/ScanHistory.jsx:790
+#: build/admin.js:49857
+#: build/admin.js:50024
+#: build/admin.js:50110
 msgid "New Cookies"
 msgstr ""
 
 #: build/admin.js:438
 #: build/admin.js:440
-#: src/admin/pages/ScanHistory.jsx:487
-#: src/admin/pages/ScanHistory.jsx:811
-#: build/admin.js:49145
-#: build/admin.js:49469
+#: src/admin/pages/ScanHistory.jsx:538
+#: src/admin/pages/ScanHistory.jsx:865
+#: build/admin.js:49858
+#: build/admin.js:50185
 msgid "Error"
 msgstr ""
 
 #: build/admin.js:440
-#: src/admin/pages/ScanHistory.jsx:552
-#: build/admin.js:49210
+#: src/admin/pages/ScanHistory.jsx:603
+#: build/admin.js:49923
 msgid "Scan History & Orchestration"
 msgstr ""
 
 #: build/admin.js:440
-#: src/admin/pages/ScanHistory.jsx:555
-#: build/admin.js:49213
+#: src/admin/pages/ScanHistory.jsx:606
+#: build/admin.js:49926
 msgid "Manage your automated compliance audits and manual deep-scans."
 msgstr ""
 
 #: build/admin.js:440
-#: src/admin/pages/ScanHistory.jsx:575
-#: build/admin.js:49233
+#: src/admin/pages/ScanHistory.jsx:626
+#: build/admin.js:49946
 msgid "Scan Now"
 msgstr ""
 
 #: build/admin.js:440
-#: src/admin/pages/ScanHistory.jsx:609
-#: build/admin.js:49267
+#: src/admin/pages/ScanHistory.jsx:660
+#: build/admin.js:49980
 msgid "Download Report"
 msgstr ""
 
 #: build/admin.js:440
-#: src/admin/pages/ScanHistory.jsx:635
-#: build/admin.js:49293
+#: src/admin/pages/ScanHistory.jsx:686
+#: build/admin.js:50006
 msgid "Date & Timestamp"
 msgstr ""
 
 #: build/admin.js:440
-#: src/admin/pages/ScanHistory.jsx:665
-#: build/admin.js:49323
+#: src/admin/pages/ScanHistory.jsx:714
+#: build/admin.js:50034
 msgid "No scans yet. Click \"Scan Now\" to run your first scan."
 msgstr ""
 
 #: build/admin.js:440
-#: src/admin/pages/ScanHistory.jsx:694
-#: build/admin.js:49352
+#: src/admin/pages/ScanHistory.jsx:744
+#: build/admin.js:50064
 msgid "Scan Details"
 msgstr ""
 
 #: build/admin.js:440
-#: src/admin/pages/ScanHistory.jsx:735
-#: build/admin.js:49393
+#: src/admin/pages/ScanHistory.jsx:785
+#: build/admin.js:50105
 msgid "Started"
 msgstr ""
 
 #: build/admin.js:440
-#: src/admin/pages/ScanHistory.jsx:736
-#: build/admin.js:49394
+#: src/admin/pages/ScanHistory.jsx:786
+#: build/admin.js:50106
 msgid "Completed"
 msgstr ""
 
 #: build/admin.js:440
-#: src/admin/pages/ScanHistory.jsx:743
-#: build/admin.js:49401
+#: src/admin/pages/ScanHistory.jsx:793
+#: build/admin.js:50113
 msgid "Third-Party Trackers"
 msgstr ""
 
 #: build/admin.js:440
-#: src/admin/pages/ScanHistory.jsx:753
-#: build/admin.js:49411
+#: src/admin/pages/ScanHistory.jsx:807
+#: build/admin.js:50127
 #, js-format
 msgid "Total: %d"
 msgstr ""
 
 #: build/admin.js:440
-#: src/admin/pages/ScanHistory.jsx:757
-#: build/admin.js:49415
+#: src/admin/pages/ScanHistory.jsx:811
+#: build/admin.js:50131
 #, js-format
 msgid "High: %d"
 msgstr ""
 
 #: build/admin.js:440
-#: src/admin/pages/ScanHistory.jsx:762
-#: build/admin.js:49420
+#: src/admin/pages/ScanHistory.jsx:816
+#: build/admin.js:50136
 #, js-format
 msgid "Med: %d"
 msgstr ""
 
 #: build/admin.js:440
-#: src/admin/pages/ScanHistory.jsx:767
-#: build/admin.js:49425
+#: src/admin/pages/ScanHistory.jsx:821
+#: build/admin.js:50141
 #, js-format
 msgid "Low: %d"
 msgstr ""
 
 #: build/admin.js:440
-#: src/admin/pages/ScanHistory.jsx:748
-#: build/admin.js:49406
+#: src/admin/pages/ScanHistory.jsx:802
+#: build/admin.js:50122
 msgid "No trackers detected."
 msgstr ""
 
 #: build/admin.js:440
-#: src/admin/pro/components/GeoTargetingSection.jsx:251
-#: build/admin.js:49777
+#: src/admin/pro/components/GeoTargetingSection.jsx:253
+#: build/admin.js:50495
 msgid "Geo rules saved."
 msgstr ""
 
 #: build/admin.js:440
-#: src/admin/pro/components/GeoTargetingSection.jsx:253
+#: src/admin/pro/components/GeoTargetingSection.jsx:255
 #: src/admin/pro/components/IntegrationsSection.jsx:146
-#: src/admin/pro/components/TrustBadgeSection.jsx:219
-#: build/admin.js:49779
-#: build/admin.js:50113
-#: build/admin.js:50510
+#: src/admin/pro/components/TrustBadgeSection.jsx:221
+#: build/admin.js:50497
+#: build/admin.js:50834
+#: build/admin.js:51232
 msgid "Save failed."
 msgstr ""
 
 #: build/admin.js:440
 #: build/admin.js:445
-#: src/admin/pages/License.jsx:33
-#: src/admin/pro/components/GeoTargetingSection.jsx:265
-#: build/admin.js:49791
-#: build/admin.js:51673
+#: src/admin/pages/License.jsx:35
+#: src/admin/pro/components/GeoTargetingSection.jsx:267
+#: build/admin.js:50509
+#: build/admin.js:52557
 msgid "Geo Targeting"
 msgstr ""
 
 #: build/admin.js:440
-#: src/admin/pro/components/GeoTargetingSection.jsx:272
-#: build/admin.js:49798
+#: src/admin/pro/components/GeoTargetingSection.jsx:274
+#: build/admin.js:50516
 msgid "Choose where the cookie consent banner should or should not appear based on visitor location."
 msgstr ""
 
 #: build/admin.js:440
-#: src/admin/pro/components/GeoTargetingSection.jsx:297
-#: build/admin.js:49823
+#: src/admin/pro/components/GeoTargetingSection.jsx:300
+#: build/admin.js:50542
 msgid "Hide banner from these countries"
 msgstr ""
 
 #: build/admin.js:440
-#: src/admin/pro/components/GeoTargetingSection.jsx:300
-#: build/admin.js:49826
+#: src/admin/pro/components/GeoTargetingSection.jsx:303
+#: build/admin.js:50545
 msgid "Banner will not appear for visitors from selected countries. Everyone else sees it by default."
 msgstr ""
 
 #: build/admin.js:440
-#: src/admin/pro/components/GeoTargetingSection.jsx:303
-#: build/admin.js:49829
+#: src/admin/pro/components/GeoTargetingSection.jsx:306
+#: build/admin.js:50548
 msgid "Search countries…"
 msgstr ""
 
 #: build/admin.js:440
 #: build/admin.js:445
-#: src/admin/pages/Settings.jsx:542
-#: src/admin/pro/components/GeoTargetingSection.jsx:332
+#: src/admin/pages/Settings.jsx:551
+#: src/admin/pro/components/GeoTargetingSection.jsx:335
 #: src/admin/pro/components/IntegrationsSection.jsx:188
-#: src/admin/pro/components/TrustBadgeSection.jsx:428
-#: build/admin.js:49858
-#: build/admin.js:50322
-#: build/admin.js:50552
-#: build/admin.js:51100
+#: src/admin/pro/components/TrustBadgeSection.jsx:431
+#: build/admin.js:50577
+#: build/admin.js:51044
+#: build/admin.js:51274
+#: build/admin.js:51831
 msgid "Saving…"
 msgstr ""
 
 #: build/admin.js:440
-#: src/admin/pro/components/GeoTargetingSection.jsx:332
-#: build/admin.js:49858
+#: src/admin/pro/components/GeoTargetingSection.jsx:335
+#: build/admin.js:50577
 msgid "Save Rules"
 msgstr ""
 
 #: build/admin.js:440
-#: src/admin/pro/components/GeoTargetingSection.jsx:285
-#: build/admin.js:49811
+#: src/admin/pro/components/GeoTargetingSection.jsx:287
+#: build/admin.js:50529
 msgid "A Pro license is required to use geo targeting. Upgrade or reactivate Pro to unlock this feature."
 msgstr ""
 
 #: build/admin.js:440
-#: src/admin/pro/components/TrustBadgeSection.jsx:21
-#: build/admin.js:49915
+#: src/admin/pro/components/TrustBadgeSection.jsx:23
+#: build/admin.js:50636
 msgid "Bottom Left"
 msgstr ""
 
 #: build/admin.js:440
-#: src/admin/pro/components/TrustBadgeSection.jsx:22
-#: build/admin.js:49916
+#: src/admin/pro/components/TrustBadgeSection.jsx:24
+#: build/admin.js:50637
 msgid "Bottom Right"
 msgstr ""
 
 #: build/admin.js:440
-#: src/admin/pro/components/TrustBadgeSection.jsx:23
-#: build/admin.js:49917
+#: src/admin/pro/components/TrustBadgeSection.jsx:25
+#: build/admin.js:50638
 msgid "Bottom Center"
 msgstr ""
 
 #: build/admin.js:440
-#: src/admin/pro/components/TrustBadgeSection.jsx:27
-#: build/admin.js:49921
+#: src/admin/pro/components/TrustBadgeSection.jsx:29
+#: build/admin.js:50642
 msgid "Minimal"
 msgstr ""
 
 #: build/admin.js:440
-#: src/admin/pro/components/TrustBadgeSection.jsx:27
-#: build/admin.js:49921
+#: src/admin/pro/components/TrustBadgeSection.jsx:29
+#: build/admin.js:50642
 msgid "Text only"
 msgstr ""
 
 #: build/admin.js:440
-#: src/admin/pro/components/TrustBadgeSection.jsx:28
-#: build/admin.js:49922
+#: src/admin/pro/components/TrustBadgeSection.jsx:30
+#: build/admin.js:50643
 msgid "Full"
 msgstr ""
 
 #: build/admin.js:440
-#: src/admin/pro/components/TrustBadgeSection.jsx:28
-#: build/admin.js:49922
+#: src/admin/pro/components/TrustBadgeSection.jsx:30
+#: build/admin.js:50643
 msgid "Shield + text"
 msgstr ""
 
 #: build/admin.js:440
-#: src/admin/pro/components/TrustBadgeSection.jsx:81
-#: src/admin/pro/components/TrustBadgeSection.jsx:198
-#: src/admin/pro/components/TrustBadgeSection.jsx:284
-#: src/admin/pro/components/TrustBadgeSection.jsx:388
-#: build/admin.js:49975
-#: build/admin.js:50092
-#: build/admin.js:50178
-#: build/admin.js:50282
+#: src/admin/pro/components/TrustBadgeSection.jsx:83
+#: src/admin/pro/components/TrustBadgeSection.jsx:200
+#: src/admin/pro/components/TrustBadgeSection.jsx:287
+#: src/admin/pro/components/TrustBadgeSection.jsx:391
+#: build/admin.js:50696
+#: build/admin.js:50813
+#: build/admin.js:50900
+#: build/admin.js:51004
 msgid "Privacy Protected"
 msgstr ""
 
 #: build/admin.js:440
-#: src/admin/pro/components/TrustBadgeSection.jsx:217
-#: build/admin.js:50111
+#: src/admin/pro/components/TrustBadgeSection.jsx:219
+#: build/admin.js:50832
 msgid "Trust badge saved."
 msgstr ""
 
 #: build/admin.js:440
 #: build/admin.js:445
-#: src/admin/pages/License.jsx:43
-#: src/admin/pro/components/TrustBadgeSection.jsx:232
-#: build/admin.js:50126
-#: build/admin.js:51683
+#: src/admin/pages/License.jsx:45
+#: src/admin/pro/components/TrustBadgeSection.jsx:234
+#: build/admin.js:50847
+#: build/admin.js:52567
 msgid "Trust Badge"
 msgstr ""
 
 #: build/admin.js:440
-#: src/admin/pro/components/TrustBadgeSection.jsx:239
-#: build/admin.js:50133
+#: src/admin/pro/components/TrustBadgeSection.jsx:241
+#: build/admin.js:50854
 msgid "Display a \"Privacy Protected\" badge on your frontend to signal to visitors that your site respects their privacy."
 msgstr ""
 
 #: build/admin.js:440
-#: src/admin/pro/components/TrustBadgeSection.jsx:266
-#: build/admin.js:50160
+#: src/admin/pro/components/TrustBadgeSection.jsx:269
+#: build/admin.js:50882
 msgid "Show trust badge on frontend"
 msgstr ""
 
 #: build/admin.js:440
-#: src/admin/pro/components/TrustBadgeSection.jsx:269
-#: build/admin.js:50163
+#: src/admin/pro/components/TrustBadgeSection.jsx:272
+#: build/admin.js:50885
 msgid "Visible on all pages when the consent banner is active."
 msgstr ""
 
 #: build/admin.js:440
-#: src/admin/pro/components/TrustBadgeSection.jsx:281
-#: build/admin.js:50175
+#: src/admin/pro/components/TrustBadgeSection.jsx:284
+#: build/admin.js:50897
 msgid "Badge Text"
 msgstr ""
 
 #: build/admin.js:440
-#: src/admin/pro/components/TrustBadgeSection.jsx:293
-#: build/admin.js:50187
+#: src/admin/pro/components/TrustBadgeSection.jsx:296
+#: build/admin.js:50909
 msgid "Position"
 msgstr ""
 
 #: build/admin.js:440
-#: src/admin/pro/components/TrustBadgeSection.jsx:333
-#: build/admin.js:50227
+#: src/admin/pro/components/TrustBadgeSection.jsx:336
+#: build/admin.js:50949
 msgid "Style"
 msgstr ""
 
 #: build/admin.js:440
-#: src/admin/pro/components/TrustBadgeSection.jsx:399
-#: build/admin.js:50293
+#: src/admin/pro/components/TrustBadgeSection.jsx:402
+#: build/admin.js:51015
 msgid "Preview"
 msgstr ""
 
 #: build/admin.js:440
-#: src/admin/pro/components/TrustBadgeSection.jsx:428
-#: build/admin.js:50322
+#: src/admin/pro/components/TrustBadgeSection.jsx:431
+#: build/admin.js:51044
 msgid "Save Badge"
 msgstr ""
 
 #: build/admin.js:440
-#: src/admin/pro/components/TrustBadgeSection.jsx:252
-#: build/admin.js:50146
+#: src/admin/pro/components/TrustBadgeSection.jsx:254
+#: build/admin.js:50867
 msgid "A Pro license is required to use the trust badge. Upgrade or reactivate Pro to unlock this feature."
 msgstr ""
 
 #: build/admin.js:440
 #: src/admin/pro/components/IntegrationsSection.jsx:144
-#: build/admin.js:50508
+#: build/admin.js:51230
 msgid "Integrations saved."
 msgstr ""
 
 #: build/admin.js:440
 #: src/admin/pro/components/IntegrationsSection.jsx:188
-#: build/admin.js:50552
+#: build/admin.js:51274
 msgid "Save Integrations"
 msgstr ""
 
 #: build/admin.js:440
-#: src/admin/pages/Settings.jsx:59
-#: build/admin.js:50617
+#: src/admin/pages/Settings.jsx:60
+#: build/admin.js:51340
 msgid "Daily"
 msgstr ""
 
 #: build/admin.js:440
-#: src/admin/pages/Settings.jsx:60
-#: build/admin.js:50618
+#: src/admin/pages/Settings.jsx:61
+#: build/admin.js:51341
 msgid "Weekly"
 msgstr ""
 
 #: build/admin.js:440
-#: src/admin/pages/Settings.jsx:61
-#: build/admin.js:50619
+#: src/admin/pages/Settings.jsx:62
+#: build/admin.js:51342
 msgid "Monthly"
 msgstr ""
 
 #: build/admin.js:440
-#: src/admin/pages/Settings.jsx:65
-#: build/admin.js:50623
+#: src/admin/pages/Settings.jsx:66
+#: build/admin.js:51346
 msgid "6 Months (Strict — CNIL / Irish DPC)"
 msgstr ""
 
 #: build/admin.js:440
-#: src/admin/pages/Settings.jsx:66
-#: build/admin.js:50624
+#: src/admin/pages/Settings.jsx:67
+#: build/admin.js:51347
 msgid "1 Year (Recommended — GDPR + CCPA)"
 msgstr ""
 
 #: build/admin.js:440
-#: src/admin/pages/Settings.jsx:67
-#: build/admin.js:50625
+#: src/admin/pages/Settings.jsx:68
+#: build/admin.js:51348
 msgid "13 Months (Max — CNIL ceiling)"
 msgstr ""
 
 #: build/admin.js:440
-#: src/admin/pages/Settings.jsx:71
-#: build/admin.js:50629
+#: src/admin/pages/Settings.jsx:72
+#: build/admin.js:51352
 msgid "Google Tag Manager"
 msgstr ""
 
 #: build/admin.js:440
-#: src/admin/pages/Settings.jsx:72
-#: build/admin.js:50630
+#: src/admin/pages/Settings.jsx:73
+#: build/admin.js:51353
 msgid "Meta Pixel"
 msgstr ""
 
 #: build/admin.js:440
-#: src/admin/pages/Settings.jsx:73
-#: build/admin.js:50631
+#: src/admin/pages/Settings.jsx:74
+#: build/admin.js:51354
 msgid "Adobe Analytics"
 msgstr ""
 
 #: build/admin.js:440
-#: src/admin/pages/Settings.jsx:210
-#: build/admin.js:50768
+#: src/admin/pages/Settings.jsx:211
+#: build/admin.js:51491
 msgid "Connect"
 msgstr ""
 
 #: build/admin.js:440
-#: src/admin/pages/Settings.jsx:222
-#: build/admin.js:50780
+#: src/admin/pages/Settings.jsx:223
+#: build/admin.js:51503
 msgid "Custom — enter days"
 msgstr ""
 
 #: build/admin.js:440
-#: src/admin/pages/Settings.jsx:245
-#: build/admin.js:50803
+#: src/admin/pages/Settings.jsx:246
+#: build/admin.js:51526
 #, js-format
 msgid "%1$d–%2$d days"
 msgstr ""
 
 #: build/admin.js:440
-#: src/admin/pages/Settings.jsx:259
-#: build/admin.js:50817
+#: src/admin/pages/Settings.jsx:260
+#: build/admin.js:51540
 msgid "Consent Storage"
 msgstr ""
 
 #: build/admin.js:440
-#: src/admin/pages/Settings.jsx:271
-#: build/admin.js:50829
+#: src/admin/pages/Settings.jsx:272
+#: build/admin.js:51552
 msgid "Storage Duration"
 msgstr ""
 
 #: build/admin.js:440
-#: src/admin/pages/Settings.jsx:275
-#: build/admin.js:50833
+#: src/admin/pages/Settings.jsx:276
+#: build/admin.js:51556
 msgid "How long consent records are kept on the server before they're automatically purged. This is your audit trail retention — independent of the visitor's cookie expiry."
 msgstr ""
 
 #: build/admin.js:440
-#: src/admin/pages/Settings.jsx:284
-#: build/admin.js:50842
+#: src/admin/pages/Settings.jsx:285
+#: build/admin.js:51565
 msgid "Download a full audit trail of user consents for compliance reviews."
 msgstr ""
 
 #: build/admin.js:440
-#: src/admin/pages/Settings.jsx:309
-#: build/admin.js:50867
+#: src/admin/pages/Settings.jsx:310
+#: build/admin.js:51590
 msgid "Data Portability Export"
 msgstr ""
 
 #: build/admin.js:440
-#: src/admin/pages/Settings.jsx:339
-#: build/admin.js:50897
+#: src/admin/pages/Settings.jsx:340
+#: build/admin.js:51620
 msgid "Consent Health"
 msgstr ""
 
 #: build/admin.js:440
-#: src/admin/pages/Settings.jsx:357
-#: build/admin.js:50915
+#: src/admin/pages/Settings.jsx:369
+#: build/admin.js:51649
 msgid "Your site is currently meeting all regulatory thresholds for the selected frameworks."
 msgstr ""
 
+#: build/admin.js:440
+#: src/admin/pages/Settings.jsx:370
+#: build/admin.js:51650
+msgid "Some compliance checks need attention. See the checklist on the Dashboard."
+msgstr ""
+
 #: build/admin.js:445
-#: src/admin/pages/Settings.jsx:421
-#: build/admin.js:50979
+#: src/admin/pages/Settings.jsx:436
+#: build/admin.js:51716
 msgid "Clear all remembered manual cookie categories? Future scans will use scanner-detected categories until you re-categorize."
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/Settings.jsx:440
-#: build/admin.js:50998
+#: src/admin/pages/Settings.jsx:455
+#: build/admin.js:51735
 #, js-format
 msgid "Cleared %d remembered classifications"
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/Settings.jsx:441
-#: build/admin.js:50999
+#: src/admin/pages/Settings.jsx:456
+#: build/admin.js:51736
 msgid "No remembered classifications to clear."
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/Settings.jsx:444
-#: build/admin.js:51002
+#: src/admin/pages/Settings.jsx:459
+#: build/admin.js:51739
 msgid "Clear failed"
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/Settings.jsx:470
-#: build/admin.js:51028
+#: src/admin/pages/Settings.jsx:479
+#: build/admin.js:51759
 msgid "Settings saved"
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/Settings.jsx:502
-#: build/admin.js:51060
+#: src/admin/pages/Settings.jsx:511
+#: build/admin.js:51791
 msgid "Cookie Consent Settings"
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/Settings.jsx:504
-#: build/admin.js:51062
+#: src/admin/pages/Settings.jsx:513
+#: build/admin.js:51793
 msgid "Manage how CookieRay displays the consent banner, stores visitor choices, blocks cookies, and handles privacy-related settings."
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/Settings.jsx:523
-#: build/admin.js:51081
+#: src/admin/pages/Settings.jsx:532
+#: build/admin.js:51812
 msgid "Discard Changes"
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/Settings.jsx:542
-#: build/admin.js:51100
+#: src/admin/pages/Settings.jsx:551
+#: build/admin.js:51831
 msgid "Save Configuration"
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/Settings.jsx:552
-#: build/admin.js:51110
+#: src/admin/pages/Settings.jsx:561
+#: build/admin.js:51841
 msgid "Banner Display"
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/Settings.jsx:554
-#: build/admin.js:51112
+#: src/admin/pages/Settings.jsx:563
+#: build/admin.js:51843
 msgid "Control how the cookie consent banner appears on your website."
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/Settings.jsx:558
-#: build/admin.js:51116
+#: src/admin/pages/Settings.jsx:567
+#: build/admin.js:51847
 msgid "Show Cookie Consent Banner"
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/Settings.jsx:559
-#: build/admin.js:51117
+#: src/admin/pages/Settings.jsx:568
+#: build/admin.js:51848
 msgid "Enable this option to display the cookie consent banner on your public website. If disabled, CookieRay will not show the banner or manage visitor consent on the frontend, but admin tools like cookie scanning, consent logs, and banner design will still work."
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/Settings.jsx:565
-#: build/admin.js:51123
+#: src/admin/pages/Settings.jsx:574
+#: build/admin.js:51854
 msgid "Show Floating Cookie Settings Button"
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/Settings.jsx:566
-#: build/admin.js:51124
+#: src/admin/pages/Settings.jsx:575
+#: build/admin.js:51855
 msgid "Display a small floating button so visitors can reopen their cookie settings after making a choice. If disabled, you can add a “Cookie Settings” link to your footer or privacy policy instead."
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/Settings.jsx:577
-#: build/admin.js:51135
+#: src/admin/pages/Settings.jsx:586
+#: build/admin.js:51866
 msgid "Consent Behavior"
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/Settings.jsx:579
-#: build/admin.js:51137
+#: src/admin/pages/Settings.jsx:588
+#: build/admin.js:51868
 msgid "Choose how CookieRay handles cookies and scripts before visitors give consent."
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/Settings.jsx:586
-#: build/admin.js:51144
+#: src/admin/pages/Settings.jsx:595
+#: build/admin.js:51875
 msgid "Log Consent Only"
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/Settings.jsx:587
-#: build/admin.js:51145
+#: src/admin/pages/Settings.jsx:596
+#: build/admin.js:51876
 msgid "Records visitor consent choices for audit purposes without blocking scripts or cookies. Suitable for websites that do not require strict cookie blocking."
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/Settings.jsx:593
-#: build/admin.js:51151
+#: src/admin/pages/Settings.jsx:602
+#: build/admin.js:51882
 msgid "Block Until Consent"
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/Settings.jsx:594
-#: build/admin.js:51152
+#: src/admin/pages/Settings.jsx:603
+#: build/admin.js:51883
 msgid "Blocks non-essential scripts and cookies until the visitor gives consent. Recommended for stricter privacy compliance needs."
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/Settings.jsx:602
-#: build/admin.js:51160
+#: src/admin/pages/Settings.jsx:611
+#: build/admin.js:51891
 msgid "Important Note About Cookie Blocking"
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/Settings.jsx:611
-#: build/admin.js:51169
+#: src/admin/pages/Settings.jsx:620
+#: build/admin.js:51900
 msgid "Some cookies may be set before CookieRay loads, especially if they are added by the server, theme, or another plugin. CookieRay can remove blocked cookies after page load, but full prevention may require blocking the source script or using server-side control."
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/Settings.jsx:617
-#: build/admin.js:51175
+#: src/admin/pages/Settings.jsx:626
+#: build/admin.js:51906
 msgid "Google Consent Mode v2"
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/Settings.jsx:619
-#: build/admin.js:51177
+#: src/admin/pages/Settings.jsx:628
+#: build/admin.js:51908
 msgid "Configure Google consent signals for services like Google Analytics, Google Ads, and Google Tag Manager."
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/Settings.jsx:622
-#: build/admin.js:51180
+#: src/admin/pages/Settings.jsx:631
+#: build/admin.js:51911
 msgid "Enable Google Consent Mode v2"
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/Settings.jsx:623
-#: build/admin.js:51181
+#: src/admin/pages/Settings.jsx:632
+#: build/admin.js:51912
 msgid "Send consent signals to Google services so they can adjust tracking behavior based on each visitor’s consent choices. Recommended if you use Google Analytics, Google Ads, or Google Tag Manager."
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/Settings.jsx:630
-#: build/admin.js:51188
+#: src/admin/pages/Settings.jsx:639
+#: build/admin.js:51919
 msgid "Uncategorized Cookie Handling"
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/Settings.jsx:632
-#: build/admin.js:51190
+#: src/admin/pages/Settings.jsx:641
+#: build/admin.js:51921
 msgid "Uncategorized cookies are cookies detected by the scanner but not yet assigned to a category. If any of these cookies are required for login, cart, checkout, security, consent storage, or core site features, assign them to the Necessary category. Otherwise, they will be blocked based on your Uncategorized Cookie Handling setting."
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/Settings.jsx:639
-#: build/admin.js:51197
+#: src/admin/pages/Settings.jsx:648
+#: build/admin.js:51928
 msgid "Always Block Uncategorized Cookies"
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/Settings.jsx:640
-#: build/admin.js:51198
+#: src/admin/pages/Settings.jsx:649
+#: build/admin.js:51929
 msgid "Blocks uncategorized cookies before and after consent, including when visitors accept all cookies. This is the safest option until each cookie is reviewed and assigned to the correct category."
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/Settings.jsx:646
-#: build/admin.js:51204
+#: src/admin/pages/Settings.jsx:655
+#: build/admin.js:51935
 msgid "Treat Uncategorized Cookies as Marketing"
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/Settings.jsx:647
-#: build/admin.js:51205
+#: src/admin/pages/Settings.jsx:656
+#: build/admin.js:51936
 msgid "Handles uncategorized cookies as Marketing cookies. They will be allowed only if the visitor accepts Marketing cookies."
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/Settings.jsx:653
-#: build/admin.js:51211
+#: src/admin/pages/Settings.jsx:662
+#: build/admin.js:51942
 msgid "Saved Cookie Categories"
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/Settings.jsx:655
-#: build/admin.js:51213
+#: src/admin/pages/Settings.jsx:664
+#: build/admin.js:51944
 msgid "CookieRay can save your manually assigned cookie categories and reuse them after future scans, so you do not need to categorize the same cookies again."
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/Settings.jsx:658
-#: build/admin.js:51216
+#: src/admin/pages/Settings.jsx:667
+#: build/admin.js:51947
 msgid "Reuse Saved Cookie Categories"
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/Settings.jsx:659
-#: build/admin.js:51217
+#: src/admin/pages/Settings.jsx:668
+#: build/admin.js:51948
 msgid "Automatically apply saved cookie categories after future scans."
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/Settings.jsx:667
-#: build/admin.js:51225
+#: src/admin/pages/Settings.jsx:676
+#: build/admin.js:51956
 msgid "Clear Saved Cookie Categories"
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/Settings.jsx:670
-#: build/admin.js:51228
+#: src/admin/pages/Settings.jsx:679
+#: build/admin.js:51959
 msgid "Remove all saved cookie categories. Existing cookies in the inventory will remain, but future scans will use only scanner-detected categories."
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/Settings.jsx:674
-#: build/admin.js:51232
+#: src/admin/pages/Settings.jsx:683
+#: build/admin.js:51963
 #, js-format
 msgid "%d remembered classifications stored."
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/Settings.jsx:685
-#: build/admin.js:51243
+#: src/admin/pages/Settings.jsx:694
+#: build/admin.js:51974
 msgid "Clear"
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/Settings.jsx:691
-#: build/admin.js:51249
+#: src/admin/pages/Settings.jsx:700
+#: build/admin.js:51980
 msgid "Consent Expiration"
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/Settings.jsx:693
-#: build/admin.js:51251
+#: src/admin/pages/Settings.jsx:702
+#: build/admin.js:51982
 msgid "Set how long a visitor’s cookie consent choice remains valid before asking again."
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/Settings.jsx:697
-#: build/admin.js:51255
+#: src/admin/pages/Settings.jsx:706
+#: build/admin.js:51986
 msgid "Ask for Consent Again After"
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/Settings.jsx:707
-#: build/admin.js:51265
+#: src/admin/pages/Settings.jsx:716
+#: build/admin.js:51996
 msgid "Choose when visitors should be asked to update their cookie consent preferences."
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/Settings.jsx:713
-#: build/admin.js:51271
+#: src/admin/pages/Settings.jsx:722
+#: build/admin.js:52002
 msgid "Automated Cookie Scans"
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/Settings.jsx:715
-#: build/admin.js:51273
+#: src/admin/pages/Settings.jsx:724
+#: build/admin.js:52004
 msgid "Automatically scan your website on a schedule to keep your cookie inventory up to date."
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/Settings.jsx:719
-#: build/admin.js:51277
+#: src/admin/pages/Settings.jsx:728
+#: build/admin.js:52008
 msgid "Enable Scheduled Scans"
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/Settings.jsx:720
-#: build/admin.js:51278
+#: src/admin/pages/Settings.jsx:729
+#: build/admin.js:52009
 msgid "Turn this on to let CookieRay scan your website automatically based on your selected frequency."
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/Settings.jsx:733
-#: build/admin.js:51291
+#: src/admin/pages/Settings.jsx:742
+#: build/admin.js:52022
 msgid "Scan Frequency"
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/License.jsx:38
-#: src/admin/pages/Settings.jsx:749
-#: build/admin.js:51307
-#: build/admin.js:51678
+#: src/admin/pages/License.jsx:40
+#: src/admin/pages/Settings.jsx:758
+#: build/admin.js:52038
+#: build/admin.js:52562
 msgid "Integrations"
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/Settings.jsx:751
-#: build/admin.js:51309
+#: src/admin/pages/Settings.jsx:760
+#: build/admin.js:52040
 msgid "Connect CookieRay with supported tracking and analytics tools."
 msgstr ""
 
 #: build/admin.js:445
 #: src/admin/pages/Support.jsx:13
-#: build/admin.js:51354
+#: build/admin.js:52223
 msgid "Need help? We're here for you."
 msgstr ""
 
 #: build/admin.js:445
 #: src/admin/pages/Support.jsx:24
-#: build/admin.js:51365
+#: build/admin.js:52234
 msgid "Contact Support"
 msgstr ""
 
 #: build/admin.js:445
 #: src/admin/pages/Support.jsx:27
-#: build/admin.js:51368
+#: build/admin.js:52237
 msgid "Submit a support request and our team will get back to you as soon as possible."
 msgstr ""
 
 #: build/admin.js:445
 #: src/admin/pages/Support.jsx:42
-#: build/admin.js:51383
+#: build/admin.js:52252
 msgid "Get Support"
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pro/components/LicenseSection.jsx:54
-#: build/admin.js:51478
+#: src/admin/pro/components/LicenseSection.jsx:67
+#: build/admin.js:52360
 msgid "License Active"
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pro/components/LicenseSection.jsx:74
-#: src/admin/pro/components/LicenseSection.jsx:131
-#: build/admin.js:51498
-#: build/admin.js:51555
+#: src/admin/pro/components/LicenseSection.jsx:87
+#: src/admin/pro/components/LicenseSection.jsx:144
+#: build/admin.js:52380
+#: build/admin.js:52437
 msgid "License Key"
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pro/components/LicenseSection.jsx:80
-#: build/admin.js:51504
+#: src/admin/pro/components/LicenseSection.jsx:93
+#: build/admin.js:52386
 msgid "Expires"
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pro/components/LicenseSection.jsx:86
-#: build/admin.js:51510
+#: src/admin/pro/components/LicenseSection.jsx:99
+#: build/admin.js:52392
 msgid "Support Until"
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pro/components/LicenseSection.jsx:113
-#: build/admin.js:51537
+#: src/admin/pro/components/LicenseSection.jsx:126
+#: build/admin.js:52419
 msgid "Deactivating…"
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pro/components/LicenseSection.jsx:113
-#: build/admin.js:51537
+#: src/admin/pro/components/LicenseSection.jsx:126
+#: build/admin.js:52419
 msgid "Deactivate License"
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pro/components/LicenseSection.jsx:128
-#: build/admin.js:51552
+#: src/admin/pro/components/LicenseSection.jsx:141
+#: build/admin.js:52434
 msgid "Enter your license key to unlock scheduled scans, geo targeting, third-party integrations, and trust badge."
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pro/components/LicenseSection.jsx:137
-#: build/admin.js:51561
+#: src/admin/pro/components/LicenseSection.jsx:150
+#: build/admin.js:52443
 msgid "Email Address"
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pro/components/LicenseSection.jsx:138
-#: build/admin.js:51562
+#: src/admin/pro/components/LicenseSection.jsx:151
+#: build/admin.js:52444
 msgid "Email used at purchase"
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pro/components/LicenseSection.jsx:150
-#: build/admin.js:51574
+#: src/admin/pro/components/LicenseSection.jsx:163
+#: build/admin.js:52456
 msgid "Activate License"
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pro/components/LicenseSection.jsx:164
-#: build/admin.js:51588
+#: src/admin/pro/components/LicenseSection.jsx:177
+#: build/admin.js:52470
 msgid "License activated successfully."
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pro/components/LicenseSection.jsx:168
-#: build/admin.js:51592
+#: src/admin/pro/components/LicenseSection.jsx:181
+#: build/admin.js:52474
 msgid "Activation failed."
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pro/components/LicenseSection.jsx:175
-#: build/admin.js:51599
+#: src/admin/pro/components/LicenseSection.jsx:188
+#: build/admin.js:52481
 msgid "License deactivated."
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pro/components/LicenseSection.jsx:178
-#: build/admin.js:51602
+#: src/admin/pro/components/LicenseSection.jsx:191
+#: build/admin.js:52484
 msgid "Deactivation failed."
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pro/components/LicenseSection.jsx:189
-#: build/admin.js:51613
+#: src/admin/pro/components/LicenseSection.jsx:202
+#: build/admin.js:52495
 msgid "CookieRay Pro License"
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/License.jsx:28
-#: build/admin.js:51668
+#: src/admin/pages/License.jsx:30
+#: build/admin.js:52552
 msgid "Automated Scans"
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/License.jsx:29
-#: build/admin.js:51669
+#: src/admin/pages/License.jsx:31
+#: build/admin.js:52553
 msgid "Schedule recurring cookie scans so your inventory stays current without manual effort."
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/License.jsx:34
-#: build/admin.js:51674
+#: src/admin/pages/License.jsx:36
+#: build/admin.js:52558
 msgid "Hide the consent banner from specific countries based on applicable regulations."
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/License.jsx:39
-#: build/admin.js:51679
-msgid "Connect Google Tag Manager, Meta Pixel, Adobe Analytics and more."
+#: src/admin/pages/License.jsx:41
+#: build/admin.js:52563
+msgid "Add Google Tag Manager, Meta Pixel, and Adobe with consent-aware loading."
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/License.jsx:44
-#: build/admin.js:51684
-msgid "Display a verified consent badge on your site to build visitor trust."
+#: src/admin/pages/License.jsx:46
+#: build/admin.js:52568
+msgid "Display a privacy trust badge on your site with your own text, position, and style."
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/License.jsx:98
-#: build/admin.js:51738
+#: src/admin/pages/License.jsx:51
+#: build/admin.js:52573
+msgid "Add your own CSS to restyle the consent banner on your live site."
+msgstr ""
+
+#: build/admin.js:445
+#: src/admin/pages/License.jsx:105
+#: build/admin.js:52627
 msgid "Active"
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/License.jsx:152
-#: build/admin.js:51792
+#: src/admin/pages/License.jsx:159
+#: build/admin.js:52681
 msgid "Unlock CookieRay Pro"
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/License.jsx:155
-#: build/admin.js:51795
+#: src/admin/pages/License.jsx:162
+#: build/admin.js:52684
 msgid "Get automated scanning, geo targeting, third-party integrations, and a trust badge — everything you need for full compliance on any site."
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/License.jsx:167
-#: build/admin.js:51807
+#: src/admin/pages/License.jsx:174
+#: build/admin.js:52696
 msgid "Get CookieRay Pro"
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/License.jsx:171
-#: build/admin.js:51811
+#: src/admin/pages/License.jsx:178
+#: build/admin.js:52700
 msgid "Already purchased? Install the pro plugin and return here to activate your license."
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/License.jsx:184
-#: build/admin.js:51824
+#: src/admin/pages/License.jsx:191
+#: build/admin.js:52713
 msgid "CookieRay Pro"
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/License.jsx:202
-#: build/admin.js:51842
+#: src/admin/pages/License.jsx:209
+#: build/admin.js:52731
 msgid "Licensed"
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/License.jsx:207
-#: build/admin.js:51847
+#: src/admin/pages/License.jsx:214
+#: build/admin.js:52736
 msgid "Manage your pro license and view included features."
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/License.jsx:217
-#: build/admin.js:51857
+#: src/admin/pages/License.jsx:224
+#: build/admin.js:52746
 msgid "What's included"
 msgstr ""
 
 #: build/admin.js:445
-#: src/admin/pages/License.jsx:239
-#: build/admin.js:51879
+#: src/admin/pages/License.jsx:246
+#: build/admin.js:52768
 msgid "Pro Features"
 msgstr ""
